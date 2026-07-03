@@ -1,0 +1,12 @@
+# Unity generated
+unity/Library/
+unity/Temp/
+unity/Obj/
+unity/Build/
+unity/Builds/
+unity/Logs/
+unity/UserSettings/
+*.csproj
+*.sln
+.DS_Store
+node_modules/

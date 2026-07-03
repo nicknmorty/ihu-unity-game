@@ -1,0 +1,3859 @@
+{
+  "caseId": "case-blackout-buffet",
+  "title": "The Blackout Buffet",
+  "tagline": "Someone poisoned the gazpacho. In the interdimensional bureaucracy, this passes for a Tuesday.",
+  "actionsPerDay": 6,
+  "days": 2,
+  "detectives": [
+    "Detective One",
+    "Detective Two"
+  ],
+  "intro": [
+    {
+      "id": "intro-cold-open",
+      "title": "The Seventh Dimension Diner",
+      "audio": "",
+      "text": "The Seventh Dimension Diner occupies a pocket of space-time that technically belongs to no one and taxes everyone equally. It was founded by a rogue dimensional cartographer who noticed that the junction of fourteen converging timelines produced a remarkable ambient quality: a permanent warm glow, a faint smell of cinnamon whose source nobody has ever located, and sightlines that, from certain booths, allow you to observe your own past mistakes from a comfortable distance. The Bureau of Interdimensional Harmonics uses it for special occasions because the rent is reasonable and it maintains a No Active Warrants policy at the door.\n\nTonight the occasion is the Annual Budget Appropriations Dinner, a mandatory affair that everyone attends and no one enjoys. The seating chart was arranged by committee, which means it was wrong. The wine arrived three courses late from a dimension where wine is used medicinally and served lukewarm. And now, twelve minutes into the soup course, Ambassador Vrell Dautrix is face-down in the cosmic gazpacho. Dautrix was the Bureau trade liaison, certified irritant, and the only person in three quadrants of the multiverse to have been formally complained about by every government he ever visited.\n\nHe is, the coroner confirms seventeen seconds later, absolutely and definitively dead."
+    },
+    {
+      "id": "intro-your-case",
+      "title": "Your Assignment",
+      "audio": "",
+      "text": "Your case assignment arrives before the coroner finishes typing. The IHU does not issue printed case files anymore. There was an incident. You will be working this one with the Bureau standard hot-seat protocol: you trade turns, share notes, and do not eat anything from the buffet until someone establishes whether it is a crime scene or merely a tragedy of catering.\n\nThe Diner has been sealed. Kitchen staff are detained on-site. The guests are being held in the lobby. Three individuals have been flagged as persons of particular interest. One additional bystander, comic in affect but potentially lucid under the right questioning, has been retained at the scene.\n\nYou have two days before the Diner ownership consortium files an insurance claim that implicates everyone present. The cosmic gazpacho is getting cold. Case: The Blackout Buffet. Victim: Ambassador Vrell Dautrix. Cause of death: pending laboratory confirmation, but the coroner used the words cardiac event in the exact tone she reserves for things that are not cardiac events. Begin."
+    }
+  ],
+  "dayTransitions": [
+    {
+      "id": "day-1-end",
+      "title": "Night Falls on the Diner",
+      "audio": "",
+      "text": "The Diner ambient glow dims on schedule, cycling into what management calls the simulated night cycle: forty minutes where the lights go mauve and music from a dimension that discovered jazz eleven thousand years ago plays softly through the walls. You compare notes in a corner booth that smells faintly of regret and the soup from two dimensions over.\n\nYou have learned things. You have not yet learned the thing that matters. Chef Marzipan Oobleck continues to answer questions in the measured professional tone she uses to describe the daily specials. Councilor Brix Fandal has complained three times about the seating. Glenda Splotch has said the words I am sure there is a perfectly rational explanation so many times it has begun to sound like a legal strategy.\n\nSomething in the kitchen does not add up. Something in the staff lockers is worse than it looks. The evidence is there. Day two begins when the mauve fades. You have six more actions. Use them like they count."
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc-main-hall",
+      "name": "The Grand Buffet Hall",
+      "blurb": "The main dining hall where the victim was found. A baroque space crammed with interdimensional civil servants who all have opinions about the seating arrangement and none of them about the corpse.",
+      "color": "#2E1B47",
+      "suspectsPresent": [
+        "suspect-brix",
+        "suspect-glenda",
+        "witness-chaz"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-body",
+          "name": "The Victim",
+          "shortDesc": "Ambassador Dautrix, face-down in the gazpacho.",
+          "grantsEvidence": [
+            "ev-toxicology"
+          ],
+          "setsFlags": [
+            "body-examined"
+          ],
+          "cond": "",
+          "followUpText": "",
+          "followUpCond": "",
+          "text": "The victim is precisely where he was found: face-down in the soup. The coroner has drawn a small chalk outline around the bowl, which nobody asked her to do and nobody stopped her from doing, because the IHU forensics team has strong feelings about process and even stronger feelings about procedure.\n\nAmbassador Vrell Dautrix. Fifty-three years old. Trade liaison, Fourth Quadrant Bureau. His formal Bureau attire is midnight blue with regulation trim. A rank sash, which witnesses report he insisted on wearing even at casual events. His hands are still curled around the edge of the table, knuckles white. He went fast.\n\nThe coroner preliminary estimate: cardiac event. She says this carefully, with the professional caution of someone who suspects cardiac event is about to become a euphemism. The lab results will reveal more. What you can see now: his soup bowl has a different rim color than the standard service bowls. A different bowl. A different order. He requested this soup specifically, tableside, by personal arrangement. That detail sits wrong. You make a note."
+        },
+        {
+          "id": "hs-soup-tureen",
+          "name": "Cosmic Gazpacho Tureen",
+          "shortDesc": "The main soup service vessel on the buffet.",
+          "grantsEvidence": [
+            "ev-order-sheet"
+          ],
+          "setsFlags": [
+            "tureen-examined"
+          ],
+          "cond": "",
+          "followUpText": "",
+          "followUpCond": "",
+          "text": "The cosmic gazpacho rotates slowly in the serving tureen, a deep violet-amber that should not exist in stable form at room temperature but does anyway, because physics in the Seventh Dimension Diner is more of a strong suggestion than a law. The serving staff confirm it was set out thirty minutes before dinner began and remained on the buffet throughout. Any guest could have accessed it.\n\nBut the victim did not take from the buffet. The seating chart confirms he was served tableside, a personal request. You examine the tureen ladle: used multiple times, standard buffet serving. The tureen shows no tampering. Whatever was done to this soup, if anything was done to this soup, was done to a single bowl, not the full batch.\n\nPinned to the buffet table leg: a carbon-copy order slip, the kind the kitchen issues for special requests. It reads: one cosmic gazpacho, tableside service, personal prep, reserved for Ambassador V. Dautrix, table two. The slip is dated and time-stamped. The victim confirmed this order personally with the kitchen when he arrived at 6:12 PM. He planned specifically for this soup. Someone planned specifically around that fact."
+        },
+        {
+          "id": "hs-broken-glass",
+          "name": "Broken Champagne Flute",
+          "shortDesc": "Shattered glass near table four, a few meters from the body.",
+          "grantsEvidence": [
+            "ev-broken-glass"
+          ],
+          "setsFlags": [],
+          "cond": "",
+          "followUpText": "",
+          "followUpCond": "",
+          "text": "A champagne flute lies in three pieces near table four, approximately two meters from where the victim was seated. The carpet shows a champagne stain and a scuff mark suggesting someone moved through quickly after the body was found.\n\nYou count the settings at table four: one flute is missing from the place that belonged to Councilor Brix Fandal, who was seated directly adjacent to the victim and was reportedly the first to notice something was wrong. Multiple witnesses confirm Brix knocked his glass over while standing abruptly.\n\nThe glass is almost certainly meaningless as evidence. A startled man knocked his drink over. This is not a crime. This is dinner. You collect a fragment anyway, because the IHU manual says to collect everything, and whoever wrote that manual had clearly been burned before by assuming something was nothing."
+        },
+        {
+          "id": "hs-seating-chart",
+          "name": "Posted Seating Chart",
+          "shortDesc": "Official dinner seating arrangement near the hall entrance.",
+          "grantsEvidence": [
+            "ev-seating-chart"
+          ],
+          "setsFlags": [
+            "seating-examined"
+          ],
+          "cond": "",
+          "followUpText": "",
+          "followUpCond": "",
+          "text": "The official seating chart is posted on a standing board near the hall entrance, printed on Bureau ceremonial paper, which is heavier than necessary and slightly iridescent. Someone has added a handwritten annotation in blue pen at the bottom: personal service, gazpacho, tableside, custom request, see kitchen notes.\n\nThe annotation was added after the original printing. The typeset ends and the handwriting begins at a visible line. The chart shows: Ambassador Dautrix at center-table position of honor. Councilor Brix Fandal immediately to his left. Glenda Splotch, the victim personal assistant, to his right. Auxiliary server Chaz is assigned to the main hall circuit. Chef Marzipan Oobleck does not appear on the seating chart; kitchen staff serve, they do not seat.\n\nThe handwritten note about the personal soup order was added by someone who knew about the special request. You want to know who made that notation, and when, and whether they were the same person who made the soup."
+        }
+      ]
+    },
+    {
+      "id": "loc-kitchen",
+      "name": "The Kitchen",
+      "blurb": "Chef Oobleck domain. Immaculate, professionally maintained, and currently the most interesting room in the building. Do not eat the gazpacho.",
+      "color": "#1B3A2E",
+      "suspectsPresent": [
+        "suspect-marzi"
+      ],
+      "hotspots": [
+        {
+          "id": "hs-prep-station",
+          "name": "Chef Prep Station",
+          "shortDesc": "Oobleck personal workstation. Recently and thoroughly cleaned.",
+          "grantsEvidence": [
+            "ev-kitchen-log"
+          ],
+          "setsFlags": [
+            "prep-examined"
+          ],
+          "cond": "",
+          "followUpText": "",
+          "followUpCond": "",
+          "text": "The kitchen tells you everything about the person who runs it. Chef Marzipan Oobleck prep station is immaculate in the way that suggests immaculate is not an accident but a practice: mise en place arranged with geometric precision, spice jars in order, cutting boards stacked by size. The work surfaces are clean.\n\nToo clean. In the particular way that means someone cleaned them recently and deliberately. The rest of the kitchen has the normal residue of a service in progress: flour, sauce, the productive chaos of professionals at work. Oobleck station has been wiped down while the others were not.\n\nThe kitchen log lives on a hook beside the pass: a physical book with tonight service prep in neat, standard entries. 6:45 PM amuse-bouche. 7:00 PM bread service. 7:20 PM soup course. The entry for the soup reads: gazpacho, full batch 24 portions plus 1 custom tableside, M.O. solo. M.O. Marzipan Oobleck. She prepped the custom portion alone."
+        },
+        {
+          "id": "hs-trash-bin",
+          "name": "Kitchen Waste Bin",
+          "shortDesc": "Standard organic waste disposal, near the prep station.",
+          "grantsEvidence": [
+            "ev-gazpacho-vial"
+          ],
+          "setsFlags": [
+            "trash-searched"
+          ],
+          "cond": "",
+          "followUpText": "",
+          "followUpCond": "",
+          "text": "The kitchen waste disposal follows strict interdimensional catering regulations: color-coded bins sorted by organic matter, recyclable materials, and a third bin labeled existentially ambiguous. The third bin is full. You choose not to examine it closely.\n\nThe main organic waste bin is where you find it: a small glass vial, approximately ten milliliters capacity, tucked under a layer of vegetable trimmings. Someone buried it. Not deeply and not well, which suggests either a hurried attempt at concealment or the confidence that no one would look.\n\nThe vial is empty but not clean. A residue coats the interior, a faint crystalline sheen that catches the kitchen fluorescents at an angle you almost miss. You bag it carefully. The vial is a specific shape: pharmaceutical-grade, the kind used for precisely calibrated dose extractions. No markings. No label. Someone in this kitchen disposed of something they did not want found, and they were almost right about no one looking."
+        },
+        {
+          "id": "hs-herb-garden",
+          "name": "Herb Garden Window",
+          "shortDesc": "Long planter box along the east wall. Extensive and unusual botanical collection.",
+          "grantsEvidence": [
+            "ev-quasar-plant"
+          ],
+          "setsFlags": [
+            "garden-examined"
+          ],
+          "cond": "",
+          "followUpText": "",
+          "followUpCond": "",
+          "text": "The kitchen herb garden occupies the window ledge along the east wall: a long planter box under grow lamps calibrated for cross-dimensional botanicals. Chef Oobleck tends it herself, a point of professional pride her sous chef mentions with the low-level enthusiasm of someone who has been told this many times.\n\nThe collection is extensive. Rosemary, thyme, dimensional basil that flickers faintly in low light, starroot, shimmer-sage. Standard high-end catering herbs. Then, in the third row from the front, approximately two-thirds down the planter: a plant you almost mistake for an ornamental fern. Delicate star-shaped leaves, silver-veined. It does not belong with the cooking herbs because it is not a cooking herb.\n\nYou look it up in the Bureau botanical database. Quasar Blossom. Dimension 7-G origin. Classification: restricted botanical. Properties listed under known derivative uses: concentrated neurotoxin preparation, restricted compounds category. Growing one is not technically illegal. Possessing the extract is a different matter entirely. You stare at the plant. The plant does not stare back. It does not need to."
+        },
+        {
+          "id": "hs-locker",
+          "name": "Chef Personal Locker",
+          "shortDesc": "Staff storage at the back of the kitchen. Oobleck locker, unlocked.",
+          "grantsEvidence": [
+            "ev-marzi-gloves",
+            "ev-marzi-record"
+          ],
+          "setsFlags": [
+            "locker-opened"
+          ],
+          "cond": "",
+          "followUpText": "",
+          "followUpCond": "",
+          "text": "The staff lockers at the back of the kitchen were not locked. There was apparently no expectation, prior to tonight, that anyone would search them. Oobleck locker is labeled with a handwritten placard: M. OOBLECK, HEAD CHEF, with a small hand-drawn star that suggests long tenure.\n\nInside: spare apron, rolled tight. A change of sensible shoes. Kitchen gloves, the kind used for precision work with sensitive compounds. You examine them under your case light. The inside of the fingers shows a faint chemical staining: a crystalline residue in the exact pattern you might expect from handling a pharmaceutical vial while wearing gloves. You bag them.\n\nBehind the spare apron: a small framed photograph, face-down. You turn it over. A family, standing in front of what was clearly a thriving restaurant, large and well-lit. On the back: Oobleck Family Restaurant, Dimension 7-G, before the embargo. Behind the photograph, folded eight times: a printed document from the Interdimensional Trade Bureau, dated eleven years ago. A formal embargo notice for Dimension 7-G culinary exports. Signed at the bottom by Ambassador Vrell Dautrix. You look at the photograph. You look at the signature. You put both in evidence bags and take a very deliberate breath."
+        }
+      ]
+    },
+    {
+      "id": "loc-foyer",
+      "name": "Diner Foyer",
+      "blurb": "The lobby and entrance area. Coats hanging, guests being held, a guest registry from a more trusting era, and a security system that is doing its best.",
+      "color": "#3A2E1B",
+      "suspectsPresent": [],
+      "hotspots": [
+        {
+          "id": "hs-coatroom",
+          "name": "Coat Check Room",
+          "shortDesc": "Unattended coat storage. Everything the guests left behind.",
+          "grantsEvidence": [
+            "ev-brix-note",
+            "ev-glenda-ledger"
+          ],
+          "setsFlags": [
+            "coatroom-searched"
+          ],
+          "cond": "",
+          "followUpText": "",
+          "followUpCond": "",
+          "text": "The coat check operates on an honor system that the Diner management insists builds community and that the IHU considers a liability. No attendant. A rack, numbered hooks, a bowl of claim tags. The investigation has sealed the coatroom, which means the coats are still here, still harboring whatever their owners did not think to remove before an unexpected homicide extended the evening.\n\nYou find Councilor Brix Fandal coat immediately: an impressive formal garment with brass buttons. In pocket three, a note on Bureau stationery, aggressive in tone even by Brix standards. It reads: Dautrix. I am on record opposing your appointment, your methods, and your continued employment. Tonight is the last time I share a table with you by compulsion. What you did to the Vendrik Accord will follow you for the rest of your career, which I intend to make appropriately short. Signed: B.F. The stationery is from last quarter. This is maintained animosity, not new.\n\nIn Glenda Splotch coat, back inner pocket: a small leather-bound notebook used for personal accounting. You flip it open. The numbers are not Bureau-formatted expenses. They are parallel records: amounts leaving the Ambassador operational budget that do not appear on any official line items. Glenda Splotch has been quietly redirecting funds for what appears to be the better part of two years. The Ambassador presumably did not know. Presumably."
+        },
+        {
+          "id": "hs-guest-registry",
+          "name": "Guest Registry",
+          "shortDesc": "The Diner physical check-in book at the entrance stand.",
+          "grantsEvidence": [],
+          "setsFlags": [
+            "registry-checked"
+          ],
+          "cond": "",
+          "followUpText": "",
+          "followUpCond": "",
+          "text": "The Diner guest registry is a physical book kept at the welcome stand, part of the establishment deliberately old-fashioned aesthetic. Tonight entry covers the Bureau dinner: twenty-two guests, six staff, two observers from the Interdimensional Event Coordination Committee who appear to have left before the soup course and are therefore, technically, fortunate.\n\nYou scan the arrivals list. Everyone checked in between 6:00 and 6:45 PM. The dinner began at 7:00 PM. The Ambassador arrived at 6:12 PM, annotated in the registry: spoke with kitchen re: special order. He confirmed his personal soup service directly with the kitchen upon arrival. He cared specifically about this soup.\n\nNo late entries. No one signed in after 6:45 PM. The Diner was a sealed guest list. Whoever did this was already inside when service began. This eliminates no one currently in the building. It includes everyone currently in the building. In the IHU tradition, this is exactly how cases start."
+        },
+        {
+          "id": "hs-staff-schedule",
+          "name": "Staff Schedule Board",
+          "shortDesc": "The kitchen shift schedule, layered with amendments and second thoughts.",
+          "grantsEvidence": [
+            "ev-timeline"
+          ],
+          "setsFlags": [
+            "schedule-examined"
+          ],
+          "cond": "",
+          "followUpText": "",
+          "followUpCond": "",
+          "text": "The staff schedule lives on a corkboard beside the staff entrance: the kind of corkboard that gets amended, re-amended, and layered with sticky notes until it looks less like a schedule and more like sediment. Tonight shift is the third amendment of the third draft.\n\nYou photograph each layer. The final version shows the critical window clearly: 6:30 to 7:00 PM was the pre-service prep period. During this window, the kitchen log confirms Chef Oobleck was assigned to, and present at, solo prep for the custom soup course. The two sous chefs were on break per the amended schedule. The kitchen was, in that thirty-minute window, Oobleck alone.\n\nThe schedule was amended at 6:25 PM. Someone shifted the sous chef break window forward by fifteen minutes. The handwriting on the amendment matches handwriting elsewhere on the schedule, which staff interviews identify as Oobleck handwriting. She wrote the schedule. She moved her own team out of the kitchen. She had the prep station, the custom bowl, and thirty unobserved minutes. The corkboard stares back at you with all the specificity of a thing that knows what it knows."
+        },
+        {
+          "id": "hs-security-monitor",
+          "name": "Security Camera Feed",
+          "shortDesc": "Aging surveillance system in the staff office off the foyer.",
+          "grantsEvidence": [],
+          "setsFlags": [
+            "security-checked"
+          ],
+          "cond": "",
+          "followUpText": "A fast scan of the recoverable footage shows: at 6:12 PM, the main hall camera captures the victim arriving and speaking with a staff member. At 6:47 PM, the kitchen camera shows a single figure moving between the prep station and the pass. The figure is in head-chef formal uniform. The face is not visible. You request full footage from forensics. The maintenance coordinator says it will take a while, in a tone suggesting a while is doing significant work in that sentence.",
+          "followUpCond": "flag:security-checked",
+          "text": "The Diner security camera system is an eleven-year-old model running on dimensional-bridge hardware discontinued eight years ago, with software patches that stopped arriving six years ago. The maintenance coordinator describes its reliability as spiritual in a tone suggesting it is anything but.\n\nThe camera covering the main dining hall was functioning tonight until 7:23 PM, at which point it displays full static. The kitchen camera went to static at 7:19 PM. Both cameras failed in the same four-minute window. The estimated time of death per the coroner preliminary is 7:15 to 7:25 PM. The IHU manual uses the phrase operationally unlikely to describe this kind of coincidence. You have come to understand that phrase as bureau-speak for pay attention.\n\nFootage from before the failures, 5:00 PM to 7:19 PM, is intact. A complete review will take time. You file a forensics request for a full copy."
+        }
+      ]
+    }
+  ],
+  "suspects": [
+    {
+      "id": "suspect-marzi",
+      "name": "Marzipan Oobleck",
+      "role": "Head Chef, Seventh Dimension Diner",
+      "color": "#4A7C59",
+      "stinger": "",
+      "startTrust": 60,
+      "startMood": "professional",
+      "dialogue": "dlg-marzi",
+      "defaultEvidenceNode": "marzi-evidence-default",
+      "accusable": true,
+      "bio": "Chef Marzipan Oobleck has worked in interdimensional catering for fourteen years, the last six as Head Chef at The Seventh Dimension Diner. Her resume includes eighteen commendations, three Interdimensional Cuisine Award nominations, and a citation for outstanding commitment to cross-dimensional dietary accommodation that still somehow tasted good. She is professionally affable, methodically precise, and in the forty minutes since the body was discovered has answered every question with the precise minimum number of words required to seem cooperative. She grew up on Dimension 7-G. She does not mention this.",
+      "evidenceResponses": [
+        {
+          "evidenceId": "ev-gazpacho-vial",
+          "node": "marzi-confronted-vial"
+        },
+        {
+          "evidenceId": "ev-quasar-plant",
+          "node": "marzi-confronted-plant"
+        },
+        {
+          "evidenceId": "ev-marzi-record",
+          "node": "marzi-confronted-record"
+        },
+        {
+          "evidenceId": "ev-marzi-gloves",
+          "node": "marzi-confronted-gloves"
+        },
+        {
+          "evidenceId": "ev-kitchen-log",
+          "node": "marzi-confronted-log"
+        }
+      ]
+    },
+    {
+      "id": "suspect-brix",
+      "name": "Councilor Brix Fandal",
+      "role": "Councilor, Fourth Sector Interdimensional Legislature",
+      "color": "#2E5077",
+      "stinger": "",
+      "startTrust": 40,
+      "startMood": "irritated",
+      "dialogue": "dlg-brix",
+      "defaultEvidenceNode": "brix-evidence-default",
+      "accusable": true,
+      "bio": "Councilor Brix Fandal regards most situations as an opportunity to be correct and most other people as an opportunity to demonstrate that they are not. He and Ambassador Dautrix feuded publicly for eleven years, primarily over the Vendrik Accord, a trade agreement Brix claims Dautrix deliberately undermined and that Dautrix publicly dismissed as the Councilor ongoing difficulty accepting outcomes. Brix was seated directly adjacent to the victim when the victim died. He does not appear upset about this. He does appear very concerned about his dinner being interrupted.",
+      "evidenceResponses": [
+        {
+          "evidenceId": "ev-brix-note",
+          "node": "brix-confronted-note"
+        }
+      ]
+    },
+    {
+      "id": "suspect-glenda",
+      "name": "Glenda Splotch",
+      "role": "Personal Assistant to Ambassador Dautrix",
+      "color": "#7C4A6E",
+      "stinger": "",
+      "startTrust": 55,
+      "startMood": "composed",
+      "dialogue": "dlg-glenda",
+      "defaultEvidenceNode": "glenda-evidence-default",
+      "accusable": true,
+      "bio": "Glenda Splotch has served as Ambassador Dautrix personal assistant for seven years, managing his schedule, his correspondence, his public commitments, and apparently a portion of his budget that was not hers to manage. She is composed in the particular way that suggests the composure is structural rather than natural. She describes the victim as a challenging but brilliant leader. She has used this exact phrase four times in the first hour. Nobody who works for a brilliant leader describes them as challenging first.",
+      "evidenceResponses": [
+        {
+          "evidenceId": "ev-glenda-ledger",
+          "node": "glenda-confronted-ledger"
+        }
+      ]
+    },
+    {
+      "id": "witness-chaz",
+      "name": "Chaz",
+      "role": "Auxiliary Server (Affiliation: IHU Bureau, undisclosed)",
+      "color": "#8B6914",
+      "stinger": "audio/chaz.mp3",
+      "startTrust": 75,
+      "startMood": "agitated",
+      "dialogue": "dlg-chaz",
+      "defaultEvidenceNode": "chaz-evidence-default",
+      "accusable": false,
+      "bio": "Chaz is working at the Diner tonight as an auxiliary server, which is not his regular job. His regular job with the IHU is considerably more involved and he has declined to explain why he is moonlighting at a catering event. He was in the main hall all evening and saw everything. He has provided three full accounts of the evening events that agree on almost every detail except which direction the victim fell, what color his suit was, what time it happened, and whether there was music playing at the time. He seems genuinely distressed. He also seems genuinely delighted that something interesting happened. These two states coexist in him without apparent tension.",
+      "evidenceResponses": [
+        {
+          "evidenceId": "ev-quasar-plant",
+          "node": "chaz-knows-plant"
+        },
+        {
+          "evidenceId": "ev-gazpacho-vial",
+          "node": "chaz-vial-reaction"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-gazpacho-vial",
+      "name": "Empty Pharmaceutical Vial",
+      "source": "Found in the kitchen organic waste bin, buried under vegetable trimmings.",
+      "detail": "A ten-milliliter pharmaceutical-grade extraction vial. Empty, but the interior bears a faint crystalline residue consistent with a refined botanical compound. Pending full lab analysis but flagged by the IHU forensics preliminary as consistent with the toxin class including Quasar Blossom extract. No labels. No markings. Deliberately discarded.",
+      "keyEvidence": true,
+      "redHerring": false
+    },
+    {
+      "id": "ev-toxicology",
+      "name": "Toxicology Report (Preliminary)",
+      "source": "Issued by IHU Bureau forensics, based on coroner preliminary examination and victim blood draw.",
+      "detail": "Cause of death: acute neurotoxin-induced cardiac arrest. The toxin is identified as a refined extract of Quasar Blossom, Dimension 7-G botanical, classification restricted. Effective dose: approximately 8 milligrams. Administration route: ingested. The extract would have been colorless and odorless in solution, undetectable in the gazpacho without a targeted panel. Time of onset from ingestion: 15 to 20 minutes, consistent with the soup course timeline.",
+      "keyEvidence": true,
+      "redHerring": false
+    },
+    {
+      "id": "ev-marzi-record",
+      "name": "Trade Embargo Document",
+      "source": "Found in Chef Oobleck personal locker, folded behind a family photograph.",
+      "detail": "A printed Interdimensional Trade Bureau embargo notice dated eleven years ago, formally sanctioning the culinary export sector of Dimension 7-G. The document cites economic restructuring requirements and trade protocol violations. At the bottom, an authorization signature: Ambassador Vrell Dautrix. The document has been handled many times. It was kept, folded and preserved, not discarded. It was a reminder.",
+      "keyEvidence": true,
+      "redHerring": false
+    },
+    {
+      "id": "ev-kitchen-log",
+      "name": "Kitchen Prep Log Entry",
+      "source": "Photographed from the physical kitchen log book, on the hook beside the pass.",
+      "detail": "Tonight soup course entry reads: gazpacho, full batch 24 portions, plus 1 custom tableside, M.O. solo. The initials M.O. indicate Marzipan Oobleck prepared the custom bowl without assistance. Other courses list two or three staff initials for prep. Only the custom soup shows a single preparer. The log is a required operational record, contemporaneously entered, difficult to falsify without destroying the page.",
+      "keyEvidence": true,
+      "redHerring": false
+    },
+    {
+      "id": "ev-quasar-plant",
+      "name": "Quasar Blossom (Live Plant)",
+      "source": "Identified in the kitchen herb garden window box, third row from the front.",
+      "detail": "A Quasar Blossom in active growth, silver-veined star-shaped leaves, origin: Dimension 7-G. Bureau botanical database classification: restricted. Known derivative uses include refined neurotoxin preparation. The plant appears to have been in cultivation for some months, based on its growth stage. It is not a culinary herb. It does not belong in a restaurant herb garden. It was placed there with a specific purpose in mind.",
+      "keyEvidence": true,
+      "redHerring": false
+    },
+    {
+      "id": "ev-marzi-gloves",
+      "name": "Chef Gloves with Chemical Residue",
+      "source": "Found in Chef Oobleck personal locker, in the pocket of her spare apron.",
+      "detail": "Kitchen work gloves, precision grade, used for handling sensitive compounds during prep. The interior of the finger areas shows a faint crystalline staining consistent with the residue class of Quasar Blossom extract. The staining is on the inside of the gloves, meaning the wearer had the compound on their hands when wearing them. Or, more precisely, the compound transferred from the gloves to the wearer and back again during use.",
+      "keyEvidence": true,
+      "redHerring": false
+    },
+    {
+      "id": "ev-timeline",
+      "name": "Amended Staff Schedule",
+      "source": "Photographed from the corkboard in the staff corridor off the foyer.",
+      "detail": "The kitchen schedule for tonight was amended at 6:25 PM, fifteen minutes before the soup course prep window. The amendment, in Chef Oobleck handwriting, shifted the two sous chef break times earlier, placing both off-floor during the 6:30 to 7:00 PM prep window. This left Oobleck alone in the kitchen for the thirty minutes during which the custom gazpacho was prepared and served. The amendment was written by the person who benefited from it.",
+      "keyEvidence": false,
+      "redHerring": false
+    },
+    {
+      "id": "ev-seating-chart",
+      "name": "Seating Chart with Annotation",
+      "source": "Photographed from the standing display board near the dining hall entrance.",
+      "detail": "The official printed seating chart, with a handwritten annotation added post-printing: personal service, gazpacho, tableside, custom request, see kitchen notes. The annotation was added in blue pen and matches a handwriting sample later compared to notation elsewhere in the kitchen. Someone ensured the kitchen knew this order was personal, tableside, and reserved. This pre-coordination made the custom bowl preparation operationally expected, not suspicious-looking in the moment.",
+      "keyEvidence": false,
+      "redHerring": false
+    },
+    {
+      "id": "ev-order-sheet",
+      "name": "Custom Soup Order Slip",
+      "source": "Found attached to the buffet table leg in the main hall.",
+      "detail": "A carbon-copy kitchen order slip for one cosmic gazpacho, tableside service, personal prep, reserved Ambassador V. Dautrix, table two. Date and time-stamped: today, 6:14 PM. This slip was filled out after Dautrix confirmed the order in person upon arriving. The victim had a standing preference for this dish at the Diner. Whoever prepared the custom bowl knew it was coming well in advance of the evening.",
+      "keyEvidence": false,
+      "redHerring": false
+    },
+    {
+      "id": "ev-brix-note",
+      "name": "Threatening Note from Councilor Brix",
+      "source": "Found in the inner pocket of Councilor Brix Fandal coat in the coat check room.",
+      "detail": "A Bureau-stationery note from Brix to Dautrix, written last quarter, stating in explicit terms that Brix opposes everything about the Ambassador and intends to end his career. Heated language. Documented antagonism. The note demonstrates significant motive, public record of enmity, and a Brix who had every reason to want Dautrix out of the picture. It does not demonstrate that Brix poisoned anyone.",
+      "keyEvidence": false,
+      "redHerring": true
+    },
+    {
+      "id": "ev-glenda-ledger",
+      "name": "Embezzlement Ledger",
+      "source": "Found in the inner pocket of Glenda Splotch coat in the coat check room.",
+      "detail": "A personal accounting notebook maintained by Glenda Splotch, documenting parallel financial records that redirect funds from Ambassador Dautrix operational budget to unspecified destinations. Running total over approximately two years. If the Ambassador had discovered this, Glenda had significant motive to silence him permanently. Whether he knew, and whether that knowledge motivated the murder, remains unclear. The ledger proves embezzlement. It does not prove murder.",
+      "keyEvidence": false,
+      "redHerring": true
+    },
+    {
+      "id": "ev-broken-glass",
+      "name": "Broken Champagne Flute Fragment",
+      "source": "Collected from the floor near table four, approximately two meters from the victim position.",
+      "detail": "A fragment of a standard-issue Diner champagne flute, from a glass that belonged to the place setting of Councilor Brix Fandal. Multiple witnesses confirm Brix knocked his glass over while standing abruptly when he noticed the victim had collapsed. The glass broke on impact with the floor. The fragment is consistent with a broken champagne flute from a startled person at a murder scene. It is not consistent with anything more interesting than that.",
+      "keyEvidence": false,
+      "redHerring": true
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dlg-marzi",
+      "suspectId": "suspect-marzi",
+      "entryNode": "marzi-greeting",
+      "entryOverrides": [
+        {
+          "cond": "evidence:ev-toxicology AND evidence:ev-quasar-plant",
+          "node": "marzi-high-trust-crack"
+        },
+        {
+          "cond": "evidence:ev-gazpacho-vial",
+          "node": "marzi-greeting-vial-known"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "marzi-greeting",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Walk me through the soup course preparation.",
+              "next": "marzi-soup-prep",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Where were you when the victim collapsed?",
+              "next": "marzi-alibi",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Tell me about your background.",
+              "next": "marzi-background",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "That will be all for now.",
+              "next": "end",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "suspect-marzi",
+              "text": "Of course. Whatever you need. I want this resolved as much as anyone, I can assure you."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I have been running this kitchen for six years and I have never had an incident. I do not intend to start."
+            },
+            {
+              "speaker": "detective",
+              "text": "We appreciate your cooperation. We have some questions about tonight."
+            }
+          ]
+        },
+        {
+          "id": "marzi-greeting-vial-known",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Tell me about the vial we found in your waste bin.",
+              "next": "marzi-confronted-vial",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Walk me through the soup course preparation.",
+              "next": "marzi-soup-prep",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "That will be all for now.",
+              "next": "end",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "suspect-marzi",
+              "text": "I was wondering when we would get to this."
+            },
+            {
+              "speaker": "detective",
+              "text": "We have a few things to discuss."
+            }
+          ]
+        },
+        {
+          "id": "marzi-soup-prep",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Why did you prepare the custom bowl alone?",
+              "next": "marzi-solo-prep",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Who else had access to the custom bowl?",
+              "next": "marzi-bowl-access",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "suspect-marzi",
+              "text": "The full batch went out at seven twenty. Standard service. Twenty-four portions from the tureen."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "The Ambassador had a standing personal request. Tableside service, specific portion size, specific temperature. I handled those personally. That is standard for VIP dietary requests."
+            },
+            {
+              "speaker": "detective",
+              "text": "Handled personally, meaning just you?"
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "The custom orders are my responsibility. Always have been."
+            }
+          ]
+        },
+        {
+          "id": "marzi-solo-prep",
+          "once": false,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-5"
+          ],
+          "choices": [
+            {
+              "text": "Your sous chefs were on a break you scheduled.",
+              "next": "marzi-confronted-schedule",
+              "cond": "evidence:ev-timeline",
+              "effects": [],
+              "consequence": "Pressing on the schedule amendment visibly shifts Oobleck composure."
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "The kitchen log shows you prepared the custom bowl entirely alone. That seems unusual for a formal service."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "It is my kitchen. I am allowed to work in it."
+            },
+            {
+              "speaker": "detective",
+              "text": "With your staff conveniently elsewhere."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "My staff was on their scheduled break. There is nothing convenient about a schedule."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "Or inconvenient, for that matter."
+            }
+          ]
+        },
+        {
+          "id": "marzi-bowl-access",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "So the answer is nobody else.",
+              "next": "marzi-solo-prep",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "suspect-marzi",
+              "text": "The custom bowl was prepared at my station, plated by me, and carried to the table by me. That is the personal service protocol."
+            },
+            {
+              "speaker": "detective",
+              "text": "No one else touched it."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "That is the point of personal service."
+            }
+          ]
+        },
+        {
+          "id": "marzi-alibi",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Anyone who can verify that?",
+              "next": "marzi-alibi-verify",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Where were you between seven fifteen and seven thirty?"
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "In the kitchen. Supervising the main course plating. That is where I always am during service."
+            },
+            {
+              "speaker": "detective",
+              "text": "The soup course ended around seven twenty."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I transitioned to main course prep. I heard a commotion from the hall. By the time I came out, people were already standing."
+            }
+          ]
+        },
+        {
+          "id": "marzi-alibi-verify",
+          "once": false,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-5"
+          ],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "suspect-marzi",
+              "text": "My sous chefs returned from break at seven fifteen. They can confirm I was at the main course station."
+            },
+            {
+              "speaker": "detective",
+              "text": "And before seven fifteen?"
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I was working alone. As noted in the log."
+            },
+            {
+              "speaker": "detective",
+              "text": "Noted."
+            }
+          ]
+        },
+        {
+          "id": "marzi-background",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Dimension 7-G. That is where the victim embargo hit hardest, is it not?",
+              "next": "marzi-dim7g",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Where are you from, originally?"
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I grew up on Dimension 7-G. My family ran a restaurant there. I came here about a decade ago, worked my way up in the industry."
+            },
+            {
+              "speaker": "detective",
+              "text": "The restaurant closed?"
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "The whole culinary export sector closed. Bureau trade sanctions. Eleven years ago."
+            }
+          ]
+        },
+        {
+          "id": "marzi-dim7g",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-10"
+          ],
+          "choices": [
+            {
+              "text": "Did you know Dautrix signed that embargo?",
+              "next": "marzi-confronted-record",
+              "cond": "evidence:ev-marzi-record",
+              "effects": [],
+              "consequence": "Confronting Marzi with the embargo document she kept for eleven years cracks her composure."
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "The Dimension 7-G culinary embargo. That destroyed a great many family businesses."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "Yes. It did."
+            },
+            {
+              "speaker": "detective",
+              "text": "Including your family business."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "The restaurant closed. My family moved on. So did I."
+            },
+            {
+              "speaker": "detective",
+              "text": "Did you."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "… Is there something specific you would like to ask?"
+            }
+          ]
+        },
+        {
+          "id": "marzi-confronted-vial",
+          "once": false,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-15"
+          ],
+          "choices": [
+            {
+              "text": "We are having it analyzed. What will the analysis find?",
+              "next": "marzi-vial-analysis",
+              "cond": "",
+              "effects": [],
+              "consequence": "Pushing on the vial analysis produces Marzi first genuine crack."
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "We found a small glass vial in your kitchen waste bin. Buried under the vegetable trimmings."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "We use a great many small containers in a professional kitchen."
+            },
+            {
+              "speaker": "detective",
+              "text": "This one had residue in it. A crystalline compound."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "We work with concentrated flavor extracts. Precision dosing."
+            },
+            {
+              "speaker": "detective",
+              "text": "From a ten-milliliter pharmaceutical extraction vial with no label."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I would need to check the supply inventory."
+            }
+          ]
+        },
+        {
+          "id": "marzi-vial-analysis",
+          "once": false,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-20",
+            "mood:suspect-marzi:guarded"
+          ],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "suspect-marzi",
+              "text": "…"
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I think I would like to speak with a Bureau representative before continuing."
+            },
+            {
+              "speaker": "detective",
+              "text": "That is certainly your right."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "Then I will exercise it."
+            }
+          ]
+        },
+        {
+          "id": "marzi-confronted-plant",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-15"
+          ],
+          "choices": [
+            {
+              "text": "The toxicology report identifies Quasar Blossom extract as the cause of death.",
+              "next": "marzi-confronted-plant-toxin",
+              "cond": "evidence:ev-toxicology",
+              "effects": [],
+              "consequence": "Linking the plant to the toxicology finding produces a visible reaction."
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "There is a Quasar Blossom growing in your kitchen herb garden."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I maintain a diverse botanical collection."
+            },
+            {
+              "speaker": "detective",
+              "text": "Quasar Blossom is classified as a restricted botanical. The Bureau database lists it under compounds with known neurotoxin derivative applications."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "Growing the plant is not illegal."
+            },
+            {
+              "speaker": "detective",
+              "text": "No. It is not."
+            }
+          ]
+        },
+        {
+          "id": "marzi-confronted-plant-toxin",
+          "once": false,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-25",
+            "mood:suspect-marzi:hostile"
+          ],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "The preliminary toxicology identifies the cause of death as Quasar Blossom extract. Refined. Precise dosage. The kind you get from a pharmaceutical-grade extraction vial."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "That is a very serious accusation."
+            },
+            {
+              "speaker": "detective",
+              "text": "It is a very serious observation."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I am not saying another word without Bureau counsel present. Not one more word."
+            }
+          ]
+        },
+        {
+          "id": "marzi-confronted-record",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-20",
+            "mood:suspect-marzi:hostile"
+          ],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "We found a document in your locker. A trade embargo notice from eleven years ago."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "…"
+            },
+            {
+              "speaker": "detective",
+              "text": "It was signed by Ambassador Vrell Dautrix. The same embargo that closed your family restaurant."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "My family worked for thirty years to build that restaurant. Thirty years. And a man who had never been to our dimension, who had never eaten our food, never spoken to a single person we knew, decided to end it. With a signature."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I kept the document because I wanted to remember what bureaucratic power looks like when it does not care about the consequences."
+            },
+            {
+              "speaker": "detective",
+              "text": "Did you want more than to remember?"
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "… I want to speak with counsel."
+            }
+          ]
+        },
+        {
+          "id": "marzi-confronted-gloves",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-10"
+          ],
+          "choices": [
+            {
+              "text": "It is the same residue class as the compound in the vial.",
+              "next": "marzi-confronted-vial",
+              "cond": "evidence:ev-gazpacho-vial",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Your kitchen gloves have a chemical staining on the interior of the fingers."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I work with botanical compounds. There is often residue."
+            },
+            {
+              "speaker": "detective",
+              "text": "This is a specific crystalline compound. The lab will identify it."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I am sure they will."
+            }
+          ]
+        },
+        {
+          "id": "marzi-confronted-log",
+          "once": false,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-5"
+          ],
+          "choices": [
+            {
+              "text": "You also moved your sous chefs off the floor for that window.",
+              "next": "marzi-confronted-schedule",
+              "cond": "evidence:ev-timeline",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "The kitchen log lists you as the sole preparer of the custom gazpacho. M.O. solo."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "As I explained, custom orders are my responsibility."
+            },
+            {
+              "speaker": "detective",
+              "text": "No assistance. No witnesses."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I did not realize I needed witnesses to make soup."
+            }
+          ]
+        },
+        {
+          "id": "marzi-confronted-schedule",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-15",
+            "mood:suspect-marzi:guarded"
+          ],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "You amended the staff schedule at six twenty-five, moving the sous chef break window earlier. Your handwriting."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "Schedules get amended. That is what schedules are for."
+            },
+            {
+              "speaker": "detective",
+              "text": "The amendment gave you thirty unobserved minutes in the kitchen immediately before the soup was served."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "It gave me thirty minutes to do my job without people in the way."
+            },
+            {
+              "speaker": "detective",
+              "text": "That is one way to describe it."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "That is the only way to describe it."
+            }
+          ]
+        },
+        {
+          "id": "marzi-evidence-default",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "I want to ask you about something we found."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "You can ask. I will answer what I can."
+            },
+            {
+              "speaker": "detective",
+              "text": "This."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I am not certain what you are expecting me to say about that."
+            }
+          ]
+        },
+        {
+          "id": "marzi-family-restaurant",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-5"
+          ],
+          "choices": [
+            {
+              "text": "What happened when it closed?",
+              "next": "marzi-closure",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Tell me about the family restaurant."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "It was called Oobleck. Which I understand sounds like a joke name in several dimensions, but on 7-G it was a family name and a point of pride."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "My parents opened it when they were twenty-two years old. It was their whole lives. My whole childhood was in that kitchen. I learned to cook before I learned to read."
+            },
+            {
+              "speaker": "detective",
+              "text": "And the embargo ended it."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "The embargo made export impossible. Without export revenue, the margins did not work. Within a year of the sanctions: closed. My parents relocated. My siblings relocated. I came here because cooking was the only thing I knew how to do and this was where the work was."
+            }
+          ]
+        },
+        {
+          "id": "marzi-closure",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Did you ever look into who authorized the embargo?",
+              "next": "marzi-researched",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "What happened to your parents?"
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "They managed. People always manage. My mother works in logistics now. My father teaches cooking classes on 7-G to children who will never be able to export what they learn to make."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "He is very good at teaching. He was always better at teaching than I was. But he would rather have had his restaurant. So would I."
+            },
+            {
+              "speaker": "detective",
+              "text": "You are very calm when you talk about this."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I have had eleven years to practice."
+            }
+          ]
+        },
+        {
+          "id": "marzi-researched",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-10"
+          ],
+          "choices": [
+            {
+              "text": "Did you know he used this Diner for Bureau events regularly?",
+              "next": "marzi-knew-bookings",
+              "cond": "",
+              "effects": [],
+              "consequence": "The next question lands like a stone in still water."
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Did you look into who was responsible for the embargo decision?"
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "Eventually. Yes."
+            },
+            {
+              "speaker": "detective",
+              "text": "And?"
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "It was not difficult to find. Trade authorization records are public. I read them, I identified the signatory, and I filed the information in a place where I would remember it."
+            },
+            {
+              "speaker": "detective",
+              "text": "Behind a photograph in your locker."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I thought I was being sentimental. I understand now it looks like something else."
+            }
+          ]
+        },
+        {
+          "id": "marzi-knew-bookings",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:-20",
+            "mood:suspect-marzi:hostile"
+          ],
+          "choices": [
+            {
+              "text": "So you knew he was coming tonight.",
+              "next": "marzi-confronted-record",
+              "cond": "",
+              "effects": [],
+              "consequence": "The silence that follows contains an entire case."
+            },
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Did you know that Ambassador Dautrix had been using this Diner for Bureau events repeatedly?"
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "…"
+            },
+            {
+              "speaker": "detective",
+              "text": "You are the head chef. You see the reservation list. You knew who was coming to this dinner."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I see every booking, yes."
+            },
+            {
+              "speaker": "detective",
+              "text": "Including this one. Including that he always orders the cosmic gazpacho tableside, personally."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "He had a standing preference."
+            }
+          ]
+        },
+        {
+          "id": "marzi-high-trust-crack",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "mood:suspect-marzi:breaking"
+          ],
+          "choices": [
+            {
+              "text": "I think you need to tell me the truth.",
+              "next": "marzi-confronted-record",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "I am not here to judge you. I am here to understand what happened.",
+              "next": "marzi-softer-close",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Marzipan. You have been cooperative and professional throughout this evening and I want to acknowledge that. But we both know the evidence points somewhere specific."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "…"
+            },
+            {
+              "speaker": "detective",
+              "text": "You do not have to keep performing composure for me. There is nobody here except the two of us and whatever actually happened tonight."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "I have been performing composure for eleven years. It is somewhat automatic at this point."
+            }
+          ]
+        },
+        {
+          "id": "marzi-softer-close",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-marzi:+5"
+          ],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "marzi-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "What he did to your family was wrong. I want you to know I understand that."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "Do you. Do you actually."
+            },
+            {
+              "speaker": "detective",
+              "text": "I think the evidence I have collected tonight tells the story of someone who carried a real and serious wound for a very long time. That is not nothing."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "It is also not a defense."
+            },
+            {
+              "speaker": "detective",
+              "text": "No. It is not. But it is the truth. And the truth matters to me."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "Then you already have what you need."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg-brix",
+      "suspectId": "suspect-brix",
+      "entryNode": "brix-greeting",
+      "entryOverrides": [
+        {
+          "cond": "evidence:ev-brix-note",
+          "node": "brix-greeting-note-known"
+        },
+        {
+          "cond": "flag:registry-checked",
+          "node": "brix-vendrik"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "brix-greeting",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "What was your relationship with the victim?",
+              "next": "brix-relationship",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "You were sitting next to him when he died. What did you see?",
+              "next": "brix-witness",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Where were you during the soup course?",
+              "next": "brix-alibi",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "That will be all for now.",
+              "next": "end",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "suspect-brix",
+              "text": "I have given my account three times to three different people. I am happy to give it a fourth time if someone will tell me when I can get a decent meal."
+            },
+            {
+              "speaker": "detective",
+              "text": "The buffet is sealed as a potential crime scene."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "I am aware. I am asking rhetorically. Ask your questions."
+            },
+            {
+              "speaker": "detective",
+              "text": "Thank you for your patience, Councilor."
+            }
+          ]
+        },
+        {
+          "id": "brix-greeting-note-known",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "We found a note in your coat. Written to the victim.",
+              "next": "brix-confronted-note",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "You were sitting next to him when he died. What did you see?",
+              "next": "brix-witness",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "That will be all for now.",
+              "next": "end",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "suspect-brix",
+              "text": "I assume you have been through the coatroom. Thorough."
+            },
+            {
+              "speaker": "detective",
+              "text": "We have some things to discuss."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "I expected as much. Ask."
+            }
+          ]
+        },
+        {
+          "id": "brix-relationship",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Enemies, then.",
+              "next": "brix-enemies",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "How would you describe your relationship with Ambassador Dautrix?"
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "Adversarial. Professionally speaking. We disagreed on virtually every major trade and policy position for the last eleven years."
+            },
+            {
+              "speaker": "detective",
+              "text": "Professionally adversarial."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "Is there another kind?"
+            }
+          ]
+        },
+        {
+          "id": "brix-enemies",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "You wrote a note threatening to end his career.",
+              "next": "brix-confronted-note",
+              "cond": "evidence:ev-brix-note",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Enemies."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "I would not say enemies. I would say we had fundamentally incompatible views on how trade sanctions should be applied and who should bear their consequences."
+            },
+            {
+              "speaker": "detective",
+              "text": "Did you want him dead?"
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "I wanted him removed from a position of influence. There are legal mechanisms for that. Apparently someone preferred a different approach."
+            },
+            {
+              "speaker": "detective",
+              "text": "Someone."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "I have no idea who. That is presumably your job to determine."
+            }
+          ]
+        },
+        {
+          "id": "brix-witness",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Did the soup look or smell unusual to you?",
+              "next": "brix-soup-obs",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "You were seated directly to his left. Walk me through what you observed."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "We did not speak during the soup course. We had said what we needed to say on the way in. I was looking at my own bowl. I noticed he had gone quiet, which was unusual for him at events where silence could be weaponized."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "I looked over. He was not moving. I stood up. I knocked my glass over, which was unfortunate. I called for the medic. The medic confirmed the obvious."
+            },
+            {
+              "speaker": "detective",
+              "text": "Did you touch him?"
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "I checked for a pulse. I am a bureaucrat, not a monster."
+            }
+          ]
+        },
+        {
+          "id": "brix-soup-obs",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Did his soup look different from the other bowls? Smell unusual?"
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "It was a different bowl. Different rim. He had a standing order for tableside service."
+            },
+            {
+              "speaker": "detective",
+              "text": "You noticed the different bowl."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "I notice things. It is how I have survived eleven years in the Bureau."
+            },
+            {
+              "speaker": "detective",
+              "text": "Did you notice anything else unusual about his soup?"
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "It smelled like the soup. Violet-amber. The Diner makes it well. I had considered requesting the same thing myself."
+            }
+          ]
+        },
+        {
+          "id": "brix-alibi",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Did you leave the table at any point during the soup course?",
+              "next": "brix-table-leave",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Where were you between seven and seven thirty?"
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "At the table. I was at the table before the soup arrived and at the table after the Ambassador stopped being alive. That is a complete accounting of my location."
+            },
+            {
+              "speaker": "detective",
+              "text": "Multiple witnesses can confirm this?"
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "Glenda Splotch was on the other side of him. She can confirm. The auxiliary server, whatever his name is, came by twice. He can confirm."
+            }
+          ]
+        },
+        {
+          "id": "brix-table-leave",
+          "once": false,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-brix:+5"
+          ],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Did you leave your seat at any point before the victim collapsed?"
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "No. I sat down at six forty-five and I did not move until I stood up over the body. Ask anyone at the table."
+            },
+            {
+              "speaker": "detective",
+              "text": "The kitchen is not accessible from the table anyway."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "No, it is not. The kitchen is through two sets of doors and the service corridor. I am not a young man and I did not go anywhere near the kitchen tonight."
+            }
+          ]
+        },
+        {
+          "id": "brix-confronted-note",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-brix:-10"
+          ],
+          "choices": [
+            {
+              "text": "It reads like a threat.",
+              "next": "brix-note-threat",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "We found a note in your coat. Written to the victim. Last quarter stationery."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "Ah. That."
+            },
+            {
+              "speaker": "detective",
+              "text": "You were carrying it tonight. At a dinner where the man was then murdered."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "I carry a great deal of correspondence. I had planned to deliver it to him directly, if the opportunity arose. It did not arise before someone else arranged for a more permanent form of closure."
+            }
+          ]
+        },
+        {
+          "id": "brix-note-threat",
+          "once": false,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-brix:+10"
+          ],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "The note reads as a threat to his career."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "It is a threat to his career. Career threats are legal. They are, in fact, standard Bureau practice."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "If I wanted the Ambassador dead, I would not have needed to be in the same room with him. I have staff who write very effective memos. I do not have staff who poison soup. I also find poisoning soup deeply inelegant as a method."
+            },
+            {
+              "speaker": "detective",
+              "text": "Inelegant."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "A proper political takedown leaves the person alive to live with the consequences. Death is the coward approach. Look elsewhere."
+            }
+          ]
+        },
+        {
+          "id": "brix-evidence-default",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "I want to show you something."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "If this is about the glass I broke, I have already explained that."
+            },
+            {
+              "speaker": "detective",
+              "text": "It is not about the glass."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "Then proceed."
+            }
+          ]
+        },
+        {
+          "id": "brix-vendrik",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "What exactly did Dautrix do to the accord?",
+              "next": "brix-vendrik-detail",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "You mentioned the Vendrik Accord. What was that?"
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "A genuinely good piece of interdimensional trade policy that Dautrix systematically hollowed out over three years of negotiation. It was supposed to create an equitable multilateral framework across six dimensions. What it became, in his hands, was a bilateral advantage tool."
+            },
+            {
+              "speaker": "detective",
+              "text": "And you blame him personally."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "Because it was personal. Everything he did was personal, he just called it policy so it felt abstract."
+            }
+          ]
+        },
+        {
+          "id": "brix-vendrik-detail",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-brix:+5"
+          ],
+          "choices": [
+            {
+              "text": "Did anyone lose specifically because of the Accord outcomes?",
+              "next": "brix-embargo-connection",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Specifically. What did he do to it?"
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "He attached a series of conditions that made the accord beneficial only to the dimensions where he had personal diplomatic relationships. Every dimension outside that network received disadvantageous terms and no meaningful recourse."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "Then he implemented a series of companion trade sanctions against the dimensions that objected. Called them trade protocol violations. Buried the whole thing in procedural language that took three years to even challenge in committee."
+            },
+            {
+              "speaker": "detective",
+              "text": "Which dimensions received sanctions?"
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "Several. Including Dimension 7-G. Their culinary export sector specifically. I fought that sanction for two years. I lost."
+            }
+          ]
+        },
+        {
+          "id": "brix-embargo-connection",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-brix:+10"
+          ],
+          "choices": [
+            {
+              "text": "The head chef here is from Dimension 7-G.",
+              "next": "brix-chef-realization",
+              "cond": "",
+              "effects": [],
+              "consequence": "A senior politician making a connection in real time. He lands it faster than you expected."
+            },
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Who lost most directly because of the Dimension 7-G sanctions?"
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "Small culinary enterprises. Family businesses, primarily. The kind of operations that depend on cross-dimensional export because the local market is not large enough to sustain them alone."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "The sanctions closed dozens of them within the year. I received correspondence for months from people who had lost everything. I could not do anything with any of it except file it in the formal protest archive, where it has sat, ignored, since the day it arrived."
+            }
+          ]
+        },
+        {
+          "id": "brix-chef-realization",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-brix:+15"
+          ],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "The head chef here is from Dimension 7-G. Her family ran a restaurant there."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "… And it closed. Under the sanctions."
+            },
+            {
+              "speaker": "detective",
+              "text": "We believe so."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "She knew who he was. She must have known. He came here regularly. The same man who signed the document that ended her family business walked into her restaurant for events and ordered the soup personally."
+            },
+            {
+              "speaker": "detective",
+              "text": "Apparently so."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "… I spent eleven years trying to legally undo what he did. Eleven years. She found a shorter route."
+            }
+          ]
+        },
+        {
+          "id": "brix-policy-view",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "brix-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "In your assessment, why did Dautrix make the trade decisions he made?"
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "Because he could. Because the Bureau gave him authority without adequate oversight and he used it in the way that expanded his influence and reduced anyone else's."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "He was not malicious in the conventional sense. He did not hate Dimension 7-G. He simply did not think about it. The people affected by his decisions were abstractions. That is its own kind of cruelty."
+            },
+            {
+              "speaker": "detective",
+              "text": "You seem to have thought about this quite a lot."
+            },
+            {
+              "speaker": "suspect-brix",
+              "text": "I have been trying to write a formal complaint about it for eleven years. The paperwork is extensive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg-glenda",
+      "suspectId": "suspect-glenda",
+      "entryNode": "glenda-greeting",
+      "entryOverrides": [
+        {
+          "cond": "evidence:ev-glenda-ledger",
+          "node": "glenda-greeting-ledger-known"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "glenda-greeting",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "How long did you work for the victim?",
+              "next": "glenda-tenure",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "What did you observe during the soup course?",
+              "next": "glenda-witness",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Did the Ambassador have any enemies?",
+              "next": "glenda-enemies",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "That will be all for now.",
+              "next": "end",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "suspect-glenda",
+              "text": "I am sure there is a perfectly rational explanation for all of this."
+            },
+            {
+              "speaker": "detective",
+              "text": "We are working to find one. We appreciate your cooperation."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Of course. He was a challenging but brilliant leader and I want justice for him as much as anyone."
+            }
+          ]
+        },
+        {
+          "id": "glenda-greeting-ledger-known",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "We found a notebook in your coat.",
+              "next": "glenda-confronted-ledger",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "What did you observe during the soup course?",
+              "next": "glenda-witness",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "That will be all for now.",
+              "next": "end",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "suspect-glenda",
+              "text": "I am sure there is a perfectly rational explanation for all of this."
+            },
+            {
+              "speaker": "detective",
+              "text": "We are finding quite a few explanations tonight."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "… Yes. I suppose you are."
+            }
+          ]
+        },
+        {
+          "id": "glenda-tenure",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Challenging. How so?",
+              "next": "glenda-challenging",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "How long were you the Ambassador personal assistant?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Seven years. Since his third posting. I managed his complete operational schedule, correspondence, and budget."
+            },
+            {
+              "speaker": "detective",
+              "text": "Seven years is a long time."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "He was a challenging but brilliant leader. The work was demanding. I was committed to it."
+            }
+          ]
+        },
+        {
+          "id": "glenda-challenging",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Did you ever consider leaving?",
+              "next": "glenda-leaving",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "You said challenging. What did that look like day to day?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "High standards. Demanding timelines. He did not tolerate errors and he did not distinguish between an error of fact and an error of judgment."
+            },
+            {
+              "speaker": "detective",
+              "text": "You managed his budget as well?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Operational expenditures. Scheduling-related costs. Standard assistant scope."
+            }
+          ]
+        },
+        {
+          "id": "glenda-leaving",
+          "once": false,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-glenda:-5"
+          ],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Seven years is a long time with someone demanding. Did you ever consider a different position?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "… You consider it. Everyone considers it. But the Ambassador was very well-connected and a positive reference from him opened a great many doors."
+            },
+            {
+              "speaker": "detective",
+              "text": "And a negative reference would close them?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "He was very thorough in his assessments. Of everything under his supervision."
+            },
+            {
+              "speaker": "detective",
+              "text": "Including his budget."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Including everything."
+            }
+          ]
+        },
+        {
+          "id": "glenda-witness",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Did he seem ill before the soup arrived?",
+              "next": "glenda-pre-soup",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "You were seated to his right during the soup course. What did you observe?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "He seemed perfectly fine. He was looking forward to the gazpacho, he always requested it when we came here. He had just commented that the bread was below his expectations."
+            },
+            {
+              "speaker": "detective",
+              "text": "And then?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "He ate perhaps three spoonfuls and then he became very still. I thought he was listening to something. Then Councilor Fandal stood up and the glass broke and everything became very loud."
+            }
+          ]
+        },
+        {
+          "id": "glenda-pre-soup",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Before the soup arrived, did the victim seem unwell? Anxious?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "He was his normal self. Demanding comments about the event organization. Complaints about the wine. Absolutely ordinary for him."
+            },
+            {
+              "speaker": "detective",
+              "text": "Did he eat or drink anything before the soup?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "He did not touch the wine. He complained about it but did not drink it. He had water. He had a bread roll. He set it down after one bite."
+            },
+            {
+              "speaker": "detective",
+              "text": "He seemed fine until the soup."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Perfectly fine. Until the soup."
+            }
+          ]
+        },
+        {
+          "id": "glenda-enemies",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Anyone specific come to mind?",
+              "next": "glenda-enemies-specific",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Did the victim have any enemies?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "The Ambassador made difficult decisions in his career. Some people found those decisions difficult to accept. That is the nature of high-level trade policy."
+            },
+            {
+              "speaker": "detective",
+              "text": "People who found his decisions difficult to accept. Names?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Councilor Fandal has been publicly hostile for years. I manage the formal complaint log. It is extensive."
+            }
+          ]
+        },
+        {
+          "id": "glenda-enemies-specific",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "What about people outside the Bureau?",
+              "next": "glenda-enemies-external",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "The Councilor is the most prominent antagonist?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Within the Bureau, yes. The Vendrik Accord dispute has been ongoing for years. Fandal wanted a completely different outcome and has never moved past not getting it."
+            },
+            {
+              "speaker": "detective",
+              "text": "Enough to act on it?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "I would not speculate. That is your job."
+            }
+          ]
+        },
+        {
+          "id": "glenda-enemies-external",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "What about the Dimension 7-G culinary embargo?",
+              "next": "glenda-embargo",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "People outside the Bureau who had reason to dislike him?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "There were industries affected by his trade decisions. The Dimension 7-G sanctions were controversial. Several embargoes produced significant economic disruption."
+            },
+            {
+              "speaker": "detective",
+              "text": "People whose livelihoods he affected."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "He would have said he was doing his job. He did say that, frequently."
+            }
+          ]
+        },
+        {
+          "id": "glenda-embargo",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Did you know the head chef here is from Dimension 7-G?",
+              "next": "glenda-chef-7g",
+              "cond": "",
+              "effects": [],
+              "consequence": "Connecting the chef background to the embargo visibly concerns Glenda."
+            },
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "The Dimension 7-G culinary embargo specifically. What do you remember about that?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "It was eleven years ago. I was new to the position. The Ambassador determined that Dimension 7-G culinary exports presented an unfair market advantage in several quadrants. The sanctions were implemented over significant local opposition."
+            },
+            {
+              "speaker": "detective",
+              "text": "Significant local opposition meaning?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Meaning the people whose businesses were closed wrote a great many letters that were filed in the correspondence archive."
+            }
+          ]
+        },
+        {
+          "id": "glenda-chef-7g",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-glenda:+5"
+          ],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "The head chef here is Marzipan Oobleck. She is from Dimension 7-G. Her family ran a restaurant that closed under that embargo."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "… I did not know that. He never mentioned it. He did not track the individual effects once a decision was finalized."
+            },
+            {
+              "speaker": "detective",
+              "text": "He came here often?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "For Bureau events. The gazpacho was his standing order. He always requested it specifically from the kitchen. I booked this venue three times in the last year."
+            }
+          ]
+        },
+        {
+          "id": "glenda-confronted-ledger",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-glenda:-25",
+            "mood:suspect-glenda:cornered"
+          ],
+          "choices": [
+            {
+              "text": "You were embezzling from him.",
+              "next": "glenda-embezzle-direct",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Did he know?",
+              "next": "glenda-embezzle-knowledge",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "We found a notebook in your coat. Personal accounting records. The figures do not match the Ambassador operational budget."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "…"
+            },
+            {
+              "speaker": "detective",
+              "text": "Two years of parallel records. Money going somewhere it was not authorized to go."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "I can explain that."
+            },
+            {
+              "speaker": "detective",
+              "text": "Please do."
+            }
+          ]
+        },
+        {
+          "id": "glenda-embezzle-direct",
+          "once": false,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-glenda:-10"
+          ],
+          "choices": [
+            {
+              "text": "Did he know?",
+              "next": "glenda-embezzle-knowledge",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "You were taking money from his operational account."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "I was redirecting funds he would not have noticed. His operational allowances were significant and he did not track line items personally."
+            },
+            {
+              "speaker": "detective",
+              "text": "Until he did."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "… He raised some questions. Recently. Yes."
+            }
+          ]
+        },
+        {
+          "id": "glenda-embezzle-knowledge",
+          "once": false,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-glenda:-15"
+          ],
+          "choices": [
+            {
+              "text": "You had reason to want him dead, then.",
+              "next": "glenda-motive-denial",
+              "cond": "",
+              "effects": [],
+              "consequence": "Pressing Glenda on motive produces a surprisingly direct response."
+            },
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Did the Ambassador know about the discrepancies?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "He had asked me to prepare a full accounting of operational expenses for next month. A full accounting. That was new. That was not his normal practice."
+            },
+            {
+              "speaker": "detective",
+              "text": "He was looking."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "He was starting to look. Yes."
+            }
+          ]
+        },
+        {
+          "id": "glenda-motive-denial",
+          "once": false,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-glenda:+10"
+          ],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "You had significant motive to silence him before he discovered what you had been doing."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Yes. I am aware of how this looks. But I did not poison him. I was sitting eighteen inches away from him and I watched him eat that soup without touching my own, because I do not eat the gazpacho, I find the color unsettling."
+            },
+            {
+              "speaker": "detective",
+              "text": "Can anyone confirm you did not touch his bowl?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Councilor Fandal was on the other side of him, watching everything. The server came by twice. And the soup was served tableside from the kitchen. I did not touch it."
+            }
+          ]
+        },
+        {
+          "id": "glenda-evidence-default",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "There is something I want to show you."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "I am sure there is a perfectly rational explanation."
+            },
+            {
+              "speaker": "detective",
+              "text": "Let us find out."
+            }
+          ]
+        },
+        {
+          "id": "glenda-explain-funds",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-glenda:-5"
+          ],
+          "choices": [
+            {
+              "text": "That is not a very convincing explanation.",
+              "next": "glenda-explanation-fails",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "You said you could explain the notebook. Explain it."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "The Ambassador had certain expenditures that he preferred not to route through official channels for reasons of personal privacy. I facilitated those on his behalf by maintaining parallel records."
+            },
+            {
+              "speaker": "detective",
+              "text": "He asked you to redirect funds from his operational budget."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "He preferred a certain degree of discretion in his personal expenses. I was providing administrative support."
+            },
+            {
+              "speaker": "detective",
+              "text": "Were there receipts."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "… The documentation is in a separate archive."
+            }
+          ]
+        },
+        {
+          "id": "glenda-explanation-fails",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-glenda:-15",
+            "mood:suspect-glenda:cornered"
+          ],
+          "choices": [
+            {
+              "text": "Did he threaten to expose you?",
+              "next": "glenda-exposure-threat",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "That is not a particularly convincing account."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "No. I know. I have been trying to make it convincing for the last six months in case exactly this situation arose."
+            },
+            {
+              "speaker": "detective",
+              "text": "Did you take the money."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Yes."
+            },
+            {
+              "speaker": "detective",
+              "text": "Why."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Because I was underpaid and overworked and I told myself I deserved it. It turns out that is what most people who do this tell themselves."
+            }
+          ]
+        },
+        {
+          "id": "glenda-exposure-threat",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-glenda:+5"
+          ],
+          "choices": [
+            {
+              "text": "But you did not poison him.",
+              "next": "glenda-alibi-firm",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Did he threaten to report you for the financial irregularities?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "He did not use the word threat. He used the word review. He said he was planning a comprehensive review of operational expenditures. His tone suggested the word review was doing significant work in that sentence."
+            },
+            {
+              "speaker": "detective",
+              "text": "So you knew what was coming."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "I had estimated I had about three weeks before the review would have found what I had been doing. I was planning to resign before then and return what I could. I was trying to calculate the minimum amount that would not result in a formal charge."
+            },
+            {
+              "speaker": "detective",
+              "text": "And tonight?"
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Tonight I sat next to him at dinner and watched him die and I cannot honestly say I felt the way I should have felt. I am not proud of that."
+            }
+          ]
+        },
+        {
+          "id": "glenda-alibi-firm",
+          "once": true,
+          "autoNext": "",
+          "effects": [
+            "trust:suspect-glenda:+10"
+          ],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "glenda-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "You had motive. But you did not poison him."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "The soup was served from the kitchen by the chef. I had no contact with it before it reached the table. Councilor Fandal can confirm I did not stand up, did not reach across the Ambassador, did not do anything except sit and wait for the bread course to be cleared."
+            },
+            {
+              "speaker": "detective",
+              "text": "You were his assistant for seven years. You arranged his travel, his reservations."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Including this dinner. Including the Diner booking. Including his standing gazpacho request, which I called ahead to confirm."
+            },
+            {
+              "speaker": "detective",
+              "text": "You called ahead."
+            },
+            {
+              "speaker": "suspect-glenda",
+              "text": "Yesterday. To confirm the tableside service and personal prep preference. I spoke with the kitchen directly. I spoke with the head chef."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg-chaz",
+      "suspectId": "witness-chaz",
+      "entryNode": "chaz-greeting",
+      "entryOverrides": [],
+      "nodes": [
+        {
+          "id": "chaz-greeting",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Walk me through everything you saw tonight.",
+              "next": "chaz-account",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Did you notice anything unusual about the soup service?",
+              "next": "chaz-soup-obs",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "What exactly is your job here?",
+              "next": "chaz-job",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "That will be all for now.",
+              "next": "end",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "witness-chaz",
+              "text": "I have been waiting to talk to you. I have been waiting for forty-five minutes. I saw the whole thing. Or most of it. The relevant parts, probably."
+            },
+            {
+              "speaker": "detective",
+              "text": "Take us through it."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Right. Yes. Where do I start."
+            }
+          ]
+        },
+        {
+          "id": "chaz-account",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "You said green. The Ambassador was wearing blue.",
+              "next": "chaz-color-correction",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "The chef. Tell me about the chef.",
+              "next": "chaz-chef-obs",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "witness-chaz",
+              "text": "Okay so I was doing the main hall circuit. Water, wine, clearing between courses. I had just passed table two for the second time when the soup arrived."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "The man in green, the Ambassador, he had his own separate bowl. Different from everyone else. Chef brought it out herself. I noticed because chefs do not usually do tableside runs for individual portions in a formal service."
+            },
+            {
+              "speaker": "detective",
+              "text": "The chef brought the bowl out herself."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "From the kitchen, yes. Through the service door. Carried it to table two. Set it down personally. He thanked her. She said something I could not hear."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Then about twelve minutes later he stopped moving, and then everything happened."
+            }
+          ]
+        },
+        {
+          "id": "chaz-color-correction",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "The chef. Tell me about the chef.",
+              "next": "chaz-chef-obs",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "You said the man in green. The Ambassador suit was midnight blue."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Was it? The lighting in here is not great. It is mauve for forty minutes a day, which really does not help color discrimination."
+            },
+            {
+              "speaker": "detective",
+              "text": "He was in blue."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Blue. Right. Yes. With the sash. Definitely a sash."
+            },
+            {
+              "speaker": "detective",
+              "text": "What else did you observe?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "The chef. I remember the chef clearly. Her I saw very well."
+            }
+          ]
+        },
+        {
+          "id": "chaz-chef-obs",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Did she go back to the kitchen immediately?",
+              "next": "chaz-chef-return",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Tell me specifically what the chef did when she brought the bowl."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "She came through the service door with the bowl on a tray. A single bowl, nothing else. She walked straight to table two. Did not stop, did not look around. Very focused."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "She set the bowl down. Said something to him. He said something back. She left. I clocked it because her body language was interesting."
+            },
+            {
+              "speaker": "detective",
+              "text": "Interesting how?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Rigid. Like she was controlling something. Chefs are usually fluid when they work. She was rigid. I notice these things."
+            }
+          ]
+        },
+        {
+          "id": "chaz-chef-return",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Did you see her wearing gloves when she served the bowl?",
+              "next": "chaz-gloves-obs",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Did she return to the kitchen immediately after delivering the bowl?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Yes. Straight back through the service door. Did not linger, did not look at anyone else at the table."
+            },
+            {
+              "speaker": "detective",
+              "text": "How long was she at the table?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Maybe twenty seconds. Just the delivery and a few words. Professional. Efficient. Very focused on delivering that one bowl."
+            }
+          ]
+        },
+        {
+          "id": "chaz-gloves-obs",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Was she wearing kitchen gloves when she brought the bowl?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "… Hm. No. She was not. Which I now realize is slightly odd because tableside service of hot dishes usually calls for protection. But she handled it bare-handed."
+            },
+            {
+              "speaker": "detective",
+              "text": "Bare-handed."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "When she came to the table, yes. She may have been wearing gloves earlier. When she came through the service door I only saw her hands briefly."
+            }
+          ]
+        },
+        {
+          "id": "chaz-soup-obs",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Did you serve the victim anything before the soup?",
+              "next": "chaz-pre-soup",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "During the soup course, did you notice anything unusual?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "The victim had a different bowl from everyone else. Different rim pattern. Brought by the chef personally rather than regular service staff. That was unusual."
+            },
+            {
+              "speaker": "detective",
+              "text": "Anything about the soup itself?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "It looked the same as the tureen batch but slightly more violet, if that is meaningful. I am not a chemist. I am not even technically a professional server at this event."
+            }
+          ]
+        },
+        {
+          "id": "chaz-pre-soup",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Did you personally serve the victim anything before the soup course?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Water. He asked for still, not sparkling. I brought it. He did not touch the wine. I refilled his water glass once around six fifty."
+            },
+            {
+              "speaker": "detective",
+              "text": "Did anyone else approach his place setting?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Glenda Splotch handed him something before service, looked like a document. He put it in his pocket. Then he complained about the bread. Then soup. Then… the rest."
+            }
+          ]
+        },
+        {
+          "id": "chaz-job",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Are you here in an official IHU capacity?",
+              "next": "chaz-official",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "What exactly is your role here tonight?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Auxiliary server. I was called in as a supplementary staff addition for the event."
+            },
+            {
+              "speaker": "detective",
+              "text": "Called in by whom?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "The staffing coordinator. Through the normal channels."
+            },
+            {
+              "speaker": "detective",
+              "text": "Your normal employment is with the IHU."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "In a different capacity. Yes."
+            }
+          ]
+        },
+        {
+          "id": "chaz-official",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Are you here in an official IHU capacity tonight?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "That is a complicated question and I am not sure I am cleared to answer it in this context."
+            },
+            {
+              "speaker": "detective",
+              "text": "You were assigned to this event."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "I was here. I am always where I need to be. That is essentially my whole thing."
+            },
+            {
+              "speaker": "detective",
+              "text": "Your whole thing."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Can we go back to the part where I tell you what I saw? I am much better at that part."
+            }
+          ]
+        },
+        {
+          "id": "chaz-knows-plant",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "We found a Quasar Blossom plant in the kitchen herb garden."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Oh. Oh no."
+            },
+            {
+              "speaker": "detective",
+              "text": "You know what it is."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Quasar Blossom is a Dimension 7-G native plant. You can use the extract in certain restricted preparations. I know this because I read a lot. Is the victim—"
+            },
+            {
+              "speaker": "detective",
+              "text": "Toxicology is pending."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Right. But if someone had access to a live plant and the knowledge to process it… That is not a coincidence you walk away from."
+            }
+          ]
+        },
+        {
+          "id": "chaz-vial-reaction",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "We found this vial in the kitchen waste bin."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "A pharmaceutical extraction vial. Ten milliliters, no label. That is a dose-calibration vial. Someone used that for a precision extraction."
+            },
+            {
+              "speaker": "detective",
+              "text": "You can identify it on sight."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "I have been in some situations. Look, whoever you are looking at in that kitchen, look harder. I saw that chef carry that bowl to that table and I saw the victim eat from it and only from it."
+            }
+          ]
+        },
+        {
+          "id": "chaz-evidence-default",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Tell me what you know about this."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Right, so that is… hmm. I may have some thoughts. Give me a moment."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "I do not immediately have specific intelligence on that particular item but I want to note I am being extremely helpful in a general sense."
+            }
+          ]
+        },
+        {
+          "id": "chaz-theory",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go on.",
+              "next": "chaz-theory-expand",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "witness-chaz",
+              "text": "I have been thinking, while waiting, which I have been doing a lot of, because there is not a lot else to do in a sealed interdimensional diner when you are not allowed to eat anything."
+            },
+            {
+              "speaker": "detective",
+              "text": "What conclusions have you reached?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "The bowl. The chef. The timing. The plant you mentioned and the vial you found. I think those four things connect and I think they connect around one person and I think you know who that is."
+            }
+          ]
+        },
+        {
+          "id": "chaz-theory-expand",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "What made you look at the plant in the herb garden?",
+              "next": "chaz-plant-knowledge",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "Walk me through your reasoning."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "The soup was delivered personally by the head chef. That is unusual for formal service. Chefs plate, service staff carry. Except when you specifically want to control who handles the bowl from prep to table."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "The victim had a standing order. He always had the same soup. If you knew that in advance, and you worked in that kitchen, the method is right there. You do not need anything complicated. You need the soup and a few minutes alone."
+            },
+            {
+              "speaker": "detective",
+              "text": "And the schedule amendment gave her those minutes."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Someone moved people out of the kitchen. I noticed the sous chefs were outside the building for their break. That is not normal for mid-service. They take breaks in the staff room."
+            }
+          ]
+        },
+        {
+          "id": "chaz-plant-knowledge",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "How did you know about Quasar Blossom properties?",
+              "next": "chaz-expertise",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "What made you notice the herb garden specifically?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "I walked through the kitchen earlier in the evening, before service. I had a brief tour. The plant caught my eye because it does not belong with cooking herbs. I know what a Quasar Blossom looks like because of a previous situation that I am not going to elaborate on."
+            },
+            {
+              "speaker": "detective",
+              "text": "Previous situation."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Bureau adjacent. Filed away. The relevant point is: I recognized it, I thought it was odd, and then a man died at dinner and the pieces started to align."
+            }
+          ]
+        },
+        {
+          "id": "chaz-expertise",
+          "once": true,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Go back.",
+              "next": "chaz-greeting",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "detective",
+              "text": "You know quite a lot about interdimensional botanicals and restricted compounds for a waiter."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "I am not technically a waiter. I have mentioned this."
+            },
+            {
+              "speaker": "detective",
+              "text": "What are you technically?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Available. At the moment. For this specific purpose."
+            },
+            {
+              "speaker": "detective",
+              "text": "Are you IHU?"
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "Broadly speaking. In a capacity I cannot currently specify. I know things about a lot of things. It comes with the job. Whatever that job currently is."
+            },
+            {
+              "speaker": "detective",
+              "text": "I am adding you to the witness statement and noting your expertise."
+            },
+            {
+              "speaker": "witness-chaz",
+              "text": "That is probably fine. Please spell Chaz correctly."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "accusation": {
+    "culpritId": "suspect-marzi",
+    "methodId": "method-poison",
+    "methods": [
+      {
+        "id": "method-poison",
+        "text": "Poisoned the victim food or drink"
+      },
+      {
+        "id": "method-strangulation",
+        "text": "Strangled the victim and staged the scene"
+      },
+      {
+        "id": "method-blunt-force",
+        "text": "Struck the victim and concealed evidence"
+      }
+    ],
+    "keyEvidenceIds": [
+      "ev-gazpacho-vial",
+      "ev-toxicology",
+      "ev-marzi-record",
+      "ev-quasar-plant",
+      "ev-kitchen-log",
+      "ev-marzi-gloves"
+    ],
+    "minSupportingEvidence": 2,
+    "reviewClosing": "The evidence is there. You have found it. The question is whether you are ready to name who is responsible, by what method, and why the evidence supports that conclusion. The Bureau will hold you to it.",
+    "reviewScript": [
+      {
+        "title": "The Victim",
+        "text": "Ambassador Vrell Dautrix was found dead at the dinner table during the soup course. The coroner preliminary indicates cardiac event, which your instincts correctly flagged as bureau-speak for something deliberate. The cause of death has since been refined: Quasar Blossom extract, a precise botanical neurotoxin, administered via his personal gazpacho bowl. He ate it and he died. Someone put it there.",
+        "evidenceId": "ev-toxicology"
+      },
+      {
+        "title": "The Method",
+        "text": "Quasar Blossom extract is a refined, colorless, odorless compound derived from a restricted Dimension 7-G botanical. The victim ingested approximately eight milligrams, enough for a swift and final cardiac arrest. The extract would have required cultivation of the source plant, a pharmaceutical-grade extraction process, and precise dosing. This was not impulsive. This was planned. Someone had been planning it for some time.",
+        "evidenceId": "ev-quasar-plant"
+      },
+      {
+        "title": "The Opportunity",
+        "text": "The victim had a standing personal gazpacho order at the Diner, always tableside, always special request. Whoever prepared that bowl had the opportunity to add the extract. The kitchen log shows the custom bowl was prepared solo by Chef Marzipan Oobleck, with her sous chefs moved off-floor by a schedule amendment she wrote herself. An empty pharmaceutical extraction vial was found in the kitchen waste bin. Her gloves show residue consistent with the compound class. She was alone in the kitchen with the victim soup for thirty minutes.",
+        "evidenceId": "ev-kitchen-log"
+      },
+      {
+        "title": "The Motive",
+        "text": "Eleven years ago, Ambassador Vrell Dautrix signed an Interdimensional Trade Bureau embargo against Dimension 7-G culinary exports. The embargo closed dozens of family businesses, including the Oobleck Family Restaurant, which had operated for thirty years. Chef Marzipan Oobleck grew up in that restaurant. She kept the embargo document in her locker, folded behind a family photograph, for more than a decade. She also cultivated a Quasar Blossom in her kitchen herb garden, a plant that has no culinary use whatsoever, for reasons the evidence makes very clear.",
+        "evidenceId": "ev-marzi-record"
+      },
+      {
+        "title": "The Other Suspects",
+        "text": "Councilor Brix Fandal had documented animosity and was seated adjacent to the victim. His note was threatening. His alibi is confirmed by multiple witnesses: he did not leave the table, and the soup was delivered from the kitchen. The kitchen is inaccessible to dining hall guests. Glenda Splotch had financial motive: the victim was about to discover her embezzlement. Her alibi is also confirmed: she was seated at the table and did not handle the bowl. Both had reasons to want the Ambassador gone. Neither had access to the bowl.",
+        "evidenceId": ""
+      }
+    ]
+  },
+  "epilogues": [
+    {
+      "id": "epilogue-win",
+      "title": "Case Closed: Full Resolution",
+      "text": "The Bureau processing takes six hours. Marzipan Oobleck is detained, questioned by two separate teams, and then by a third team who were not satisfied with the first two accounts. She makes no further statements without counsel present, which is her legal right and which everyone in the room understands to mean that the case is over.\n\nThe forensics panel on the extraction vial confirms Quasar Blossom extract at a concentration consistent with the lethal dose. The glove residue matches. The plant in the kitchen was the source material. The log, the schedule amendment, the photograph, the document: all of it assembles into a case that the Bureau legal team describes as straightforward, which in Bureau legal parlance means someone is going to be in formal detention for a very long time.\n\nOobleck is formally charged with the premeditated murder of Ambassador Vrell Dautrix under Interdimensional Homicide Protocol Seven. At her formal arraignment, she is asked if she has anything to say. She says: he destroyed thirty years of my family work with a signature and he never looked back. I want that on the record.\n\nIt goes on the record.\n\nCouncilor Brix Fandal, as he is escorted from the Diner, tells a Bureau journalist that this would have been avoided if better people had been making trade policy for the last decade. Nobody argues with him. Glenda Splotch is referred to a separate financial crimes review that she faces with the exhausted composure of someone who expected this to happen eventually and is relieved it happened this way rather than the other way. The Seventh Dimension Diner reopens the following week. The cosmic gazpacho is, briefly, removed from the menu. It comes back. It is very good.\n\nCase closed. IHU records show: detectives performed with full Bureau credit. The Blackout Buffet: solved.",
+      "audio": ""
+    },
+    {
+      "id": "epilogue-partial",
+      "title": "Case Closed: Recoverable Partial",
+      "text": "The accusation is filed. The evidence package is submitted. And then, in the slow bureaucratic aftermath, gaps begin to appear. The suspect you named had motive, and the evidence you gathered was real. But the Bureau counsel team, reviewing your case file, notes that several critical connecting pieces remain absent.\n\nThe case proceeds to a formal hearing. The suspect is detained pending investigation. Additional Bureau resources are assigned. The forensics team makes the connections you were close to making. Three weeks later, with a more complete evidentiary package, the case reaches a satisfactory resolution.\n\nYour contribution is noted in the case file. The Bureau training review will cite this case as an example of a recoverable partial investigation. The Diner remains closed for an additional two weeks while the supplementary investigation concludes. The cosmic gazpacho goes cold. So does your coffee, waiting for the full report to come in.\n\nRecoverable. That is what they call it. You decide to call it a learning experience. Next time, you will find every piece before you speak.",
+      "audio": ""
+    },
+    {
+      "id": "epilogue-janus",
+      "title": "JANUS Notation: Wrong Conclusion",
+      "text": "The accusation is filed with confidence. The Bureau receives it. The evidence is reviewed. And then a message arrives that begins with the words we regret to inform you, which in Bureau legal correspondence is the formal opening for a notification that the investigation has reached an incorrect conclusion.\n\nThe person you accused was not responsible for the death of Ambassador Vrell Dautrix. The Bureau forensics team, conducting a parallel investigation that was activated upon your accusation filing, has assembled the actual evidentiary chain. It was someone you had the evidence to identify. You had the evidence. You chose the wrong conclusion.\n\nYour file receives a JANUS notation. In IHU parlance, this means you had the map and drew the wrong destination. It is not career-ending, but it is remembered. The actual perpetrator is quietly apprehended before they can disappear.\n\nThe Bureau debrief is thorough. The debriefer asks at what point you decided to stop following the evidence and start following your instinct. You do not have a good answer. You will think about this for a long time. The JANUS notation sits in your file and is very patient.\n\nStart again. Look harder. The evidence was there.",
+      "audio": ""
+    }
+  ]
+}
