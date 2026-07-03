@@ -172,7 +172,7 @@ namespace IHU.UI
 
         static string TrustStars(SuspectState ss)
         {
-            int t = ss != null ? Mathf.Clamp(ss.trust, 0, 5) : 0;
+            int t = ss != null ? Mathf.Clamp(Mathf.RoundToInt(ss.trust / 20f), 0, 5) : 0;
             string s = "";
             for (int i = 0; i < 5; i++) s += i < t ? "★" : "☆";
             return s;
@@ -195,7 +195,7 @@ namespace IHU.UI
             var review = UIFactory.TextButton(bar.transform, "Review",
                 st.reviewCompleted ? "REVIEW & ACCUSE ▶" : "REVIEW THE CASE ▶  <size=24>(required before accusing)</size>", 32,
                 UIFactory.Accent, UIFactory.Bg,
-                delegate { Gc.Dispatch(GameAction.Make(ActionType.StartReview)); });
+                delegate { Gc.Dispatch(GameAction.Make(st.reviewCompleted ? ActionType.CompleteReview : ActionType.StartReview)); });
             UIFactory.Place(review.gameObject, new Vector2(0.51f, 0.14f), new Vector2(0.85f, 0.86f), Vector2.zero, Vector2.zero);
 
             var pause = UIFactory.TextButton(bar.transform, "Pause", "ESC ≡", 32,

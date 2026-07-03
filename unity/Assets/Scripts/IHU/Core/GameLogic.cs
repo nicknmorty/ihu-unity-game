@@ -277,10 +277,13 @@ namespace IHU.Core
 
         static void CompleteReview(GameState s, List<GameEvent> ev)
         {
-            s.reviewCompleted = true;
-            s.AddJournal("Case review completed. Accusation unlocked.");
-            ev.Add(GameEvent.Make(EventType.Consequence,
-                "Because you walked the board → the accusation is now unlocked."));
+            if (!s.reviewCompleted)
+            {
+                s.reviewCompleted = true;
+                s.AddJournal("Case review completed. Accusation unlocked.");
+                ev.Add(GameEvent.Make(EventType.Consequence,
+                    "Because you walked the board → the accusation is now unlocked."));
+            }
             SetPhase(s, GamePhase.Accusation, ev);
         }
 
@@ -478,6 +481,11 @@ namespace IHU.Core
                     {
                         sp.trust += delta;
                         ev.Add(GameEvent.Make(EventType.TrustChanged, null, parts[0], delta.ToString()));
+                        var spDef = FindSuspect(c, parts[0]);
+                        string spName = spDef != null ? spDef.name : parts[0];
+                        s.AddJournal(delta >= 0
+                            ? spName + " trusts you a little more."
+                            : spName + " trusts you a little less.");
                     }
                 }
                 return;

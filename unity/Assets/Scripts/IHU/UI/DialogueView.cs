@@ -73,7 +73,8 @@ namespace IHU.UI
             string mood = ss != null ? ss.mood : "neutral";
             int trust = ss != null ? ss.trust : 0;
             string stars = "";
-            for (int i = 0; i < 5; i++) stars += i < Mathf.Clamp(trust, 0, 5) ? "★" : "☆";
+            int starCount = Mathf.Clamp(Mathf.RoundToInt(trust / 20f), 0, 5);
+            for (int i = 0; i < 5; i++) stars += i < starCount ? "★" : "☆";
             _header.text = sus.name + "   <size=30><color=#9AA3B8>" + sus.role +
                 "   •   mood: " + mood + "   •   trust: " + stars + "</color></size>";
 

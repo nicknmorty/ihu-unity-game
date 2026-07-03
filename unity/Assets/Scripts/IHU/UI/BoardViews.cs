@@ -160,19 +160,28 @@ namespace IHU.UI
             if (_step < total)
             {
                 var step = steps[_step];
-                UIFactory.Paragraph(content, "<b>" + (_step + 1) + " / " + total + " — " + step.title + "</b>",
+                // Never spoil evidence the player has not found: redact the
+                // step body (and title) when its evidence is undiscovered.
+                bool haveStepEvidence = string.IsNullOrEmpty(step.evidenceId) ||
+                    Gc.State.HasEvidence(step.evidenceId);
+                string stepTitle = haveStepEvidence ? step.title : "UNDISCOVERED EVIDENCE";
+                UIFactory.Paragraph(content, "<b>" + (_step + 1) + " / " + total + " — " + stepTitle + "</b>",
                     36, UIFactory.Accent);
-                UIFactory.Paragraph(content, step.text.Replace("\\n", "\n"), 32, UIFactory.TextMain);
+                if (haveStepEvidence)
+                    UIFactory.Paragraph(content, step.text.Replace("\\n", "\n"), 32, UIFactory.TextMain);
+                else
+                    UIFactory.Paragraph(content,
+                        "<i>The Bureau’s notes on this thread are sealed. Whatever it was, you never put it on the board — something is still out there.</i>",
+                        32, UIFactory.TextDim);
 
                 if (!string.IsNullOrEmpty(step.evidenceId))
                 {
                     var def = GameLogic.FindEvidence(Gc.Case, step.evidenceId);
-                    bool have = Gc.State.HasEvidence(step.evidenceId);
                     string name = def != null ? def.name : step.evidenceId;
                     UIFactory.Paragraph(content,
-                        have ? "<color=#5DBB8D>✓ ON THE BOARD: " + name + "</color>"
+                        haveStepEvidence ? "<color=#5DBB8D>✓ ON THE BOARD: " + name + "</color>"
                              : "<color=#C24B4B>✗ NOT ON YOUR BOARD: something like this is still out there.</color>",
-                        32, have ? UIFactory.AccentAlt : UIFactory.Danger);
+                        32, haveStepEvidence ? UIFactory.AccentAlt : UIFactory.Danger);
                 }
 
                 var next = UIFactory.TextButton(Root.transform, "Next",
