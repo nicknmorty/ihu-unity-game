@@ -181,6 +181,7 @@ Condition strings are evaluated by the runtime condition parser (see `ConditionP
 |---|---|
 | `flag:flag-name` | True if flag has been set |
 | `evidence:ev-id` | True if evidence item is in collection |
+| `mood:suspect-id:tag` | True if suspect mood currently matches the tag |
 | `trust:suspect-id:>=N` | True if suspect trust is at least N |
 | `trust:suspect-id:<=N` | True if suspect trust is at most N |
 | `A AND B` | Both conditions must be true |
@@ -194,7 +195,7 @@ Effect strings are applied by the runtime effect executor.
 | Pattern | Meaning |
 |---|---|
 | `grant:ev-id` | Add evidence to collection |
-| `set:flag-name` | Set a flag |
+| `flag:flag-name` | Set a flag |
 | `trust:suspect-id:+N` | Increase trust by N |
 | `trust:suspect-id:-N` | Decrease trust by N |
 | `mood:suspect-id:tag` | Set suspect mood |

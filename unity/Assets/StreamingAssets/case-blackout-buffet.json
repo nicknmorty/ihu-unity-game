@@ -444,12 +444,24 @@
       "entryNode": "marzi-greeting",
       "entryOverrides": [
         {
+          "cond": "flag:suspect-marzi-lawyered-up",
+          "node": "marzi-lawyered-up"
+        },
+        {
           "cond": "evidence:ev-toxicology AND evidence:ev-quasar-plant",
           "node": "marzi-high-trust-crack"
         },
         {
           "cond": "evidence:ev-gazpacho-vial",
           "node": "marzi-greeting-vial-known"
+        },
+        {
+          "cond": "mood:suspect-marzi:hostile",
+          "node": "marzi-hostile-greeting"
+        },
+        {
+          "cond": "mood:suspect-marzi:guarded",
+          "node": "marzi-guarded-greeting"
         }
       ],
       "nodes": [
@@ -539,6 +551,119 @@
             {
               "speaker": "detective",
               "text": "We have a few things to discuss."
+            }
+          ]
+        },
+        {
+          "id": "marzi-guarded-greeting",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Walk me through the soup course preparation.",
+              "next": "marzi-soup-prep",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Where were you when the victim collapsed?",
+              "next": "marzi-alibi",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Tell me about your background.",
+              "next": "marzi-background",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "That will be all for now.",
+              "next": "end",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "suspect-marzi",
+              "text": "I will answer what I am required to answer."
+            },
+            {
+              "speaker": "detective",
+              "text": "Then let us keep this precise."
+            }
+          ]
+        },
+        {
+          "id": "marzi-hostile-greeting",
+          "once": false,
+          "autoNext": "",
+          "effects": [],
+          "choices": [
+            {
+              "text": "Walk me through the soup course preparation.",
+              "next": "marzi-soup-prep",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Where were you when the victim collapsed?",
+              "next": "marzi-alibi",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "Tell me about your background.",
+              "next": "marzi-background",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            },
+            {
+              "text": "That will be all for now.",
+              "next": "end",
+              "cond": "",
+              "effects": [],
+              "consequence": ""
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "suspect-marzi",
+              "text": "Ask your question."
+            },
+            {
+              "speaker": "detective",
+              "text": "We still need answers."
+            },
+            {
+              "speaker": "suspect-marzi",
+              "text": "You have been collecting them aggressively enough."
+            }
+          ]
+        },
+        {
+          "id": "marzi-lawyered-up",
+          "once": false,
+          "autoNext": "end",
+          "effects": [],
+          "choices": [],
+          "lines": [
+            {
+              "speaker": "suspect-marzi",
+              "text": "I have already asked for a Bureau representative. I am not answering further questions until counsel is present."
+            },
+            {
+              "speaker": "detective",
+              "text": "Understood."
             }
           ]
         },
@@ -892,12 +1017,13 @@
           "autoNext": "",
           "effects": [
             "trust:suspect-marzi:-20",
-            "mood:suspect-marzi:guarded"
+            "mood:suspect-marzi:guarded",
+            "flag:suspect-marzi-lawyered-up"
           ],
           "choices": [
             {
-              "text": "Go back.",
-              "next": "marzi-greeting",
+              "text": "End the conversation.",
+              "next": "end",
               "cond": "",
               "effects": [],
               "consequence": ""
@@ -974,12 +1100,13 @@
           "autoNext": "",
           "effects": [
             "trust:suspect-marzi:-25",
-            "mood:suspect-marzi:hostile"
+            "mood:suspect-marzi:hostile",
+            "flag:suspect-marzi-lawyered-up"
           ],
           "choices": [
             {
-              "text": "Go back.",
-              "next": "marzi-greeting",
+              "text": "End the conversation.",
+              "next": "end",
               "cond": "",
               "effects": [],
               "consequence": ""
@@ -1010,12 +1137,13 @@
           "autoNext": "",
           "effects": [
             "trust:suspect-marzi:-20",
-            "mood:suspect-marzi:hostile"
+            "mood:suspect-marzi:hostile",
+            "flag:suspect-marzi-lawyered-up"
           ],
           "choices": [
             {
-              "text": "Go back.",
-              "next": "marzi-greeting",
+              "text": "End the conversation.",
+              "next": "end",
               "cond": "",
               "effects": [],
               "consequence": ""

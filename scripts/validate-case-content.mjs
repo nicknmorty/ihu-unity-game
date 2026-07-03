@@ -85,6 +85,11 @@ function checkCondAtom(t, where, ids, suspectIds) {
     if (!ids.evidence.has(id)) add('error', `${where} condition references missing evidence ${id}`);
   } else if (t.startsWith('flag:') || t.startsWith('!flag:')) {
     // Free-form flag names; no closed vocabulary to check.
+  } else if (t.startsWith('mood:')) {
+    const parts = t.slice('mood:'.length).split(':');
+    if (parts.length !== 2 || !suspectIds.has(parts[0]) || !parts[1]) {
+      add('error', `${where} has malformed mood condition: ${t}`);
+    }
   } else if (t.startsWith('day>=')) {
     // Day gate; no reference check needed.
   } else if (t.startsWith('presented:')) {
@@ -122,7 +127,7 @@ function checkEffect(effect, where, ids, suspectIds) {
   if (effect.startsWith('grant:')) {
     const id = effect.slice('grant:'.length);
     if (!ids.evidence.has(id)) add('error', `${where} effect grants missing evidence ${id}`);
-  } else if (effect.startsWith('set:')) {
+  } else if (effect.startsWith('set:') || effect.startsWith('flag:')) {
     // Free-form flag; no closed vocabulary.
   } else if (effect.startsWith('trust:')) {
     const parts = effect.split(':');

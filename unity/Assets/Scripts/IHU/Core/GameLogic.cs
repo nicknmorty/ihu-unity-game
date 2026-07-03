@@ -156,13 +156,19 @@ namespace IHU.Core
         {
             var suspect = FindSuspect(c, action.a);
             if (suspect == null) { ev.Add(GameEvent.Make(EventType.Refused, "Unknown suspect.")); return; }
+            var tree = FindTree(c, suspect.dialogue);
+            if (IsLawyeredUp(s, suspect.id))
+            {
+                SetPhase(s, GamePhase.Dialogue, ev);
+                Jump(s, c, tree, ResolveEntry(s, tree), ev);
+                return;
+            }
             if (!SpendAction(s, c, "Interrogated " + suspect.name, ev)) return;
             var ss = s.GetSuspect(suspect.id);
             if (ss != null) ss.timesInterrogated++;
             if (!string.IsNullOrEmpty(suspect.stinger))
                 ev.Add(GameEvent.Make(EventType.PlayAudio, null, suspect.stinger));
             SetPhase(s, GamePhase.Dialogue, ev);
-            var tree = FindTree(c, suspect.dialogue);
             Jump(s, c, tree, ResolveEntry(s, tree), ev);
         }
 
@@ -233,6 +239,12 @@ namespace IHU.Core
         {
             var suspect = FindSuspect(c, action.a);
             if (suspect == null) { ev.Add(GameEvent.Make(EventType.Refused, "Unknown suspect.")); return; }
+            var tree = FindTree(c, suspect.dialogue);
+            if (IsLawyeredUp(s, suspect.id))
+            {
+                Jump(s, c, tree, ResolveEntry(s, tree), ev);
+                return;
+            }
             var ss = s.GetSuspect(suspect.id);
             string target = suspect.defaultEvidenceNode;
             if (suspect.evidenceResponses != null)
@@ -246,7 +258,6 @@ namespace IHU.Core
                 ev.Add(GameEvent.Make(EventType.Refused, suspect.name + " glances at it and shrugs. Nothing lands."));
                 return;
             }
-            var tree = FindTree(c, suspect.dialogue);
             Jump(s, c, tree, target, ev);
         }
 
@@ -333,7 +344,7 @@ namespace IHU.Core
         // or_expr  := and_expr (' OR ' and_expr)*
         // and_expr := not_expr (' AND ' not_expr | '&' not_expr)*   ['&' = legacy]
         // not_expr := 'NOT ' not_expr | atom
-        // atom     := 'evidence:ID' | 'flag:ID'
+        // atom     := 'evidence:ID' | 'flag:ID' | 'mood:SUSPECT:MOOD'
         //           | 'trust:SUSPECT:>=N' | 'trust:SUSPECT:<=N'
         //           | 'day>=N' | 'presented:SUSPECT:EVIDENCE'
         //           | 'hasEvidence:ID' | '!hasEvidence:ID' | '!flag:ID'  [legacy]
@@ -379,6 +390,13 @@ namespace IHU.Core
             // Schema grammar (CONTENT-SCHEMA.md)
             if (t.StartsWith("evidence:")) return s.HasEvidence(t.Substring(9));
             if (t.StartsWith("flag:")) return s.HasFlag(t.Substring(5));
+            if (t.StartsWith("mood:"))
+            {
+                var parts = t.Substring(5).Split(':');
+                if (parts.Length != 2) return false;
+                var sp = s.GetSuspect(parts[0]);
+                return sp != null && sp.mood == parts[1];
+            }
             // Legacy aliases (kept for backward compatibility)
             if (t.StartsWith("hasEvidence:")) return s.HasEvidence(t.Substring(12));
             if (t.StartsWith("!hasEvidence:")) return !s.HasEvidence(t.Substring(13));
@@ -479,17 +497,25 @@ namespace IHU.Core
                     int delta = ParseInt(parts[1].Replace("+", ""));
                     if (sp != null && delta != 0)
                     {
-                        sp.trust += delta;
-                        ev.Add(GameEvent.Make(EventType.TrustChanged, null, parts[0], delta.ToString()));
+                        int before = sp.trust;
+                        sp.trust = Math.Max(0, Math.Min(100, sp.trust + delta));
+                        int actualDelta = sp.trust - before;
+                        if (actualDelta == 0) return;
+                        ev.Add(GameEvent.Make(EventType.TrustChanged, null, parts[0], actualDelta.ToString()));
                         var spDef = FindSuspect(c, parts[0]);
                         string spName = spDef != null ? spDef.name : parts[0];
-                        s.AddJournal(delta >= 0
+                        s.AddJournal(actualDelta >= 0
                             ? spName + " trusts you a little more."
                             : spName + " trusts you a little less.");
                     }
                 }
                 return;
             }
+        }
+
+        static bool IsLawyeredUp(GameState s, string suspectId)
+        {
+            return s != null && s.HasFlag(suspectId + "-lawyered-up");
         }
 
         // ---- Lookups ----------------------------------------------------------
