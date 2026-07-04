@@ -309,12 +309,12 @@ namespace IHU.Core
             var supplied = string.IsNullOrEmpty(action.c) ? new string[0] : action.c.Split(',');
             if (acc.keyEvidenceIds != null)
                 foreach (var eid in supplied)
-                    if (Array.IndexOf(acc.keyEvidenceIds, eid) >= 0) support++;
+                    if (Array.IndexOf(acc.keyEvidenceIds, eid) >= 0 && s.HasEvidence(eid)) support++;
             bool supported = support >= Math.Max(1, acc.minSupportingEvidence);
 
             string outcome;
             if (culpritRight && methodRight && supported) outcome = "win";
-            else if (!culpritRight && action.flag) outcome = "janus";
+            else if (action.flag && (!culpritRight || !methodRight)) outcome = "janus";
             else outcome = "partial";
 
             if (outcome == "partial")

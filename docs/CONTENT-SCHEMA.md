@@ -206,4 +206,5 @@ Effect strings are applied by the runtime effect executor.
 |---|---|
 | Correct culprit + correct method + >= minSupportingEvidence key evidence | **epilogue-win** |
 | Correct culprit + correct method + < minSupportingEvidence key evidence | **epilogue-partial** (recoverable) |
-| Wrong culprit or wrong method | **epilogue-janus** (JANUS fail) |
+| Confident (flag) + wrong culprit or wrong method | **epilogue-janus** (JANUS fail) |
+| Not confident + wrong culprit or wrong method | **epilogue-partial** (recoverable) |
